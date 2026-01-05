@@ -1,0 +1,1641 @@
+﻿Image_Tag,Frequency,Sememe_Count,Sememes_List
+建筑,25523,2,building|建筑物 | build|建造
+柱子,14383,3,part|部件 | building|建筑物 | bone|骨
+手工艺品,13762,5,artifact|人工物 | produce|制造 | human|人 | part|部件 | hand|手
+手写,13171,2,write|写 | FormValue|形状值
+字迹,13170,6,trace|痕 | write|写 | human|人 | part|部件 | hand|手 | appear|出现
+雕像,13164,3,cubic|体 | image|图像 | carve|雕刻
+雕塑,11451,3,cubic|体 | image|图像 | carve|雕刻
+博物馆,11337,3,public|共 | display|展示 | InstitutePlace|场所
+寺庙,11120,3,salute|致敬 | religion|宗教 | facilities|设施
+地板,9939,5,material|材料 | planar|面 | building|建筑物 | base|根 | part|部件
+地面,9572,9,planar|面 | place|地方 | building|建筑物 | land|陆地 | earth|大地 | base|根 | part|部件 | skin|皮 | AttachmentValue|归属值
+天空,9452,1,sky|空域
+灯光,8089,1,lights|光
+夜景,8004,5,Scene|景象 | night|夜 | inanimate|无生物 | day|日 | time|时间
+光线,7668,1,lights|光
+桌子,7541,2,furniture|家具 | put|放置
+标志,7107,2,mean|指代 | mark|标志
+容器,6870,3,tool|用具 | store|保存 | put|放置
+天花板,6736,2,part|部件 | building|建筑物
+游乐园,6139,5,child|少儿 | tour|旅游 | recreation|娱乐 | human|人 | facilities|设施
+男人,6051,4,human|人 | spouse|配偶 | male|男 | family|家庭
+灯笼,5952,2,illuminate|照射 | tool|用具
+广场,5516,1,InstitutePlace|场所
+艺术,5472,4,method|方法 | GoodLooking|好看 | affairs|事务 | entertainment|艺
+吸引力,5404,3,entity|实体 | attract|吸引 | Ability|能力
+表格,5374,2,Content|内容 | document|文书
+神社,5125,5,ProperName|专 | salute|致敬 | religion|宗教 | Japan|日本 | facilities|设施
+烟花,5073,3,congratulate|祝贺 | tool|用具 | WhileAway|消闲
+房间,5021,3,room|房间 | physical|物质 | NounUnit|名量
+公园,4415,5,FlowerGrass|花草 | rest|休息 | recreation|娱乐 | tree|树 | facilities|设施
+女人,4369,5,spouse|配偶 | female|女 | mass|众 | human|人 | family|家庭
+栏杆,4273,3,defend|防守 | part|部件 | building|建筑物
+红色,3805,2,progressive|先进 | red|红
+服装,3732,1,clothing|衣物
+匾额,3726,2,tool|用具 | write|写
+动物,3611,2,animal|兽 | AnimalHuman|动物
+石头,3583,1,stone|土石
+玻璃,3344,2,material|材料 | artifact|人工物
+拱门,3239,3,part|部件 | building|建筑物 | mouth|口
+楼梯,3210,3,part|部件 | nerve|络 | building|建筑物
+陶器,2904,1,tool|用具
+水路,2879,3,route|道路 | cross|越过 | waters|水域
+通向,2768,1,LeadTo|通往
+集市,2647,4,InstitutePlace|场所 | sell|卖 | buy|买 | commerce|商业
+人群,2645,3,human|人 | ordinary|普通 | mass|众
+铁轨,2529,5,material|材料 | LandVehicle|车 | route|道路 | linear|线 | metal|金属
+模型,2459,2,produce|制造 | tool|用具
+收藏品,2370,2,gather|采集 | artifact|人工物
+花瓶,2300,5,FlowerGrass|花草 | thing|万物 | put|放置 | decorate|装饰 | tool|用具
+凳子,2282,2,furniture|家具 | sit|坐蹲
+海报,2167,2,shows|表演物 | readings|读物
+救援,2166,1,rescue|救助
+霓虹灯,2117,2,illuminate|照射 | tool|用具
+孩子,2097,6,child|少儿 | junior|小辈 | mass|众 | lineal|直系 | human|人 | family|家庭
+狂欢节,2060,3,ComeTogether|集聚 | recreation|娱乐 | fact|事情
+树冠,2016,4,head|头 | part|部件 | physiology|生理学 | tree|树
+顶棚,2016,2,part|部件 | building|建筑物
+走廊,2008,3,part|部件 | nerve|络 | building|建筑物
+公告栏,1989,4,announce|发表 | text|语文 | put|放置 | facilities|设施
+装饰,1861,3,tool|用具 | decorate|装饰 | able|能
+碟子,1786,3,edible|食物 | tool|用具 | put|放置
+长袍,1779,6,PutOn|穿戴 | religion|宗教 | clothing|衣物 | human|人 | part|部件 | body|身
+小路,1777,2,route|道路 | branch|支
+玩具,1746,2,tool|用具 | recreation|娱乐
+游乐,1695,1,recreation|娱乐
+女孩,1673,6,child|少儿 | junior|小辈 | female|女 | lineal|直系 | human|人 | family|家庭
+舞台,1668,3,perform|表演 | entertainment|艺 | facilities|设施
+照片,1575,2,image|图像 | TakePicture|拍摄
+设计,1574,4,Pattern|样式 | plans|规划 | plan|计划 | artifact|人工物
+木板,1538,2,material|材料 | wood|木
+天际线,1519,4,city|市 | earth|大地 | location|位置 | sky|空域
+工具,1507,1,implement|器具
+衣服,1500,1,clothing|衣物
+夜空,1496,1,sky|空域
+设施,1480,2,facilities|设施 | industrial|工
+城墙,1473,4,place|地方 | coil|缠绕 | city|市 | facilities|设施
+结构,1458,3,thing|万物 | part|部件 | bone|骨
+屏幕,1446,3,part|部件 | display|展示 | implement|器具
+食物,1439,1,edible|食物
+地毯,1427,3,decorate|装饰 | tool|用具 | cover|遮盖
+交叉,1425,1,BeAcross|相交
+木头,1401,1,wood|木
+礼堂,1355,1,room|房间
+办公大楼,1348,4,house|房屋 | engage|从事 | duty|责任 | affairs|事务
+喷泉,1320,4,jet|喷出 | decorate|装饰 | facilities|设施 | water|水
+乐园,1312,10,child|少儿 | place|地方 | reside|住下 | happy|幸福 | beautiful|美 | tour|旅游 | recreation|娱乐 | humanized|拟人 | human|人 | facilities|设施
+数字,1274,5,Amount|多少 | entity|实体 | Quantity|数量 | symbol|符号 | math|数学
+黏土,1269,1,stone|土石
+蓝色,1258,1,blue|蓝
+游客,1248,2,human|人 | tour|旅游
+白色,1240,3,white|白 | physical|物质 | Color|颜色
+岩层,1224,2,part|部件 | earth|大地
+电梯,1217,4,MoveItUp|上移 | transport|运送 | MoveItDown|下移 | facilities|设施
+景观,1204,2,Scene|景象 | inanimate|无生物
+洋娃娃,1191,2,tool|用具 | recreation|娱乐
+盒子,1175,3,tool|用具 | store|保存 | put|放置
+盘子,1169,7,Range|幅度 | Attribute|属性 | entity|实体 | edible|食物 | put|放置 | event|事件 | tool|用具
+窗帘,1162,3,decorate|装饰 | tool|用具 | cover|遮盖
+过山车,1107,3,LandVehicle|车 | tool|用具 | WhileAway|消闲
+路面,1082,3,part|部件 | skin|皮 | route|道路
+时钟,1081,3,tool|用具 | time|时间 | tell|告诉
+码头,1072,8,place|地方 | city|市 | waters|水域 | ship|船 | put|放置 | CeaseCauseTOMove|终止他移 | BeNear|靠近 | facilities|设施
+人行道,1057,2,route|道路 | walk|走
+绿色,1037,5,protect|保护 | entity|实体 | PropertyValue|特性值 | Environment|情况 | green|绿
+堡垒,1001,2,military|军 | facilities|设施
+男孩,1000,3,child|少儿 | human|人 | male|男
+滑动,982,1,slide|滑
+画画,977,1,draw|画
+图画,977,2,draw|画 | image|图像
+青铜,976,1,metal|金属
+面团,968,2,edible|食物 | material|材料
+运动,917,7,sport|体育 | function|活动 | fact|事情 | persuade|劝说 | politics|政 | exercise|锻炼 | AlterLocation|变空间位置
+雕刻,912,3,cubic|体 | image|图像 | carve|雕刻
+纸板,861,2,material|材料 | wrap|包扎
+传统,853,4,human|人 | Conventionality|正宗性 | orthodox|正统 | group|群体
+航站楼,852,5,undergo|经受 | aircraft|飞行器 | regulation|规矩 | arrive|到达 | facilities|设施
+制作,849,1,produce|制造
+卷轴,830,2,document|文书 | bend|折弯
+长卷,823,3,draw|画 | image|图像 | bend|折弯
+椅子,764,2,furniture|家具 | sit|坐蹲
+路标,764,2,route|道路 | mark|标志
+地方,749,12,place|地方 | space|空间 | entity|实体 | RelateNot|无关 | part|部件 | component|部分 | affairs|事务 | organization|组织 | local|归属地方 | military|军 | AttachmentValue|归属值 | delimit|划定
+斜坡,744,4,protruding|凸 | part|部件 | skin|皮 | land|陆地
+护城河,738,3,protect|保护 | facilities|设施 | waters|水域
+粉色,732,2,light|淡 | red|红
+屋顶,726,3,house|房屋 | part|部件 | head|头
+武器,721,4,mental|精神 | method|方法 | military|军 | weapon|武器
+毯子,707,3,tool|用具 | cover|遮盖 | sleep|睡
+图片,702,1,image|图像
+隔间,700,3,part|部件 | room|房间 | affairs|事务
+尖顶,691,3,inanimate|无生物 | head|头 | part|部件
+植物,690,1,plant|植物
+黄色,690,2,yellow|黄 | lascivious|淫
+小屋,688,1,house|房屋
+火花,673,1,fire|火
+迷宫,669,2,complicated|繁 | facilities|设施
+文本,663,1,text|语文
+形状,653,2,entity|实体 | Form|形状
+喷雾,622,2,jet|喷出 | gas|气
+木马,622,5,SportTool|运动器材 | recreation|娱乐 | deceive|欺骗 | plans|规划 | tool|用具
+餐桌,618,3,edible|食物 | furniture|家具 | put|放置
+盔甲,612,3,protect|保护 | tool|用具 | fight|争斗
+终端,600,1,computer|电脑
+黑色,592,2,covert|隐秘 | black|黑
+犀牛,588,1,beast|走兽
+形象,588,3,able|能 | image|图像 | express|表示
+盾牌,584,10,military|军 | protect|保护 | defend|防守 | weapon|武器 | part|部件 | body|身 | reason|道理 | human|人 | fake|伪 | tool|用具
+糕点,573,1,food|食品
+摩托车,568,2,LandVehicle|车 | automatic|自动
+衣料,563,3,clothing|衣物 | tool|用具 | material|材料
+手臂,554,4,arm|臂 | AnimalHuman|动物 | physiology|生理学 | part|部件
+夫妇,546,4,female|女 | spouse|配偶 | human|人 | family|家庭
+日落,543,5,celestial|天体 | GoDown|下去 | night|夜 | day|日 | time|时间
+街景,528,2,Scene|景象 | building|建筑物
+滑板,524,7,machine|机器 | sport|体育 | industrial|工 | fact|事情 | exercise|锻炼 | SportTool|运动器材 | part|部件
+线条,524,2,linear|线 | shape|物形
+手推车,511,2,manual|非自动 | LandVehicle|车
+自动扶梯,504,4,MoveItUp|上移 | transport|运送 | MoveItDown|下移 | facilities|设施
+框架,497,3,thing|万物 | part|部件 | bone|骨
+壁灯,488,2,illuminate|照射 | tool|用具
+外壳,485,3,part|部件 | skin|皮 | physical|物质
+围墙,485,3,part|部件 | skin|皮 | building|建筑物
+浮动,485,3,QuantityChange|量变 | float|漂 | change|变
+电子器件,480,1,implement|器具
+器械,476,3,military|军 | weapon|武器 | implement|器具
+乐器,476,1,MusicTool|乐器
+窗台,474,4,part|部件 | building|建筑物 | base|根 | eye|眼
+紫色,471,1,purple|紫
+栅栏,470,5,building|建筑物 | obstruct|阻止 | defend|防守 | fittings|配件 | part|部件
+纸袋,469,4,inanimate|无生物 | tool|用具 | NounUnit|名量 | put|放置
+莲花,467,1,FlowerGrass|花草
+背景,449,10,Scene|景象 | inanimate|无生物 | past|过去 | entertainment|艺 | tool|用具 | decorate|装饰 | human|人 | perform|表演 | experience|感受 | Relationship|关系
+半身像,448,5,cubic|体 | draw|画 | image|图像 | carve|雕刻 | TakePicture|拍摄
+影子,443,2,lights|光 | trace|痕
+大象,442,1,beast|走兽
+花园,442,8,place|地方 | ResidentialArea|居民区 | FlowerGrass|花草 | rest|休息 | recreation|娱乐 | tree|树 | planting|栽植 | facilities|设施
+黄金,433,2,metal|金属 | chemistry|化学
+游戏,423,2,WhileAway|消闲 | fact|事情
+地图,422,2,image|图像 | earth|大地
+陶瓷,420,2,material|材料 | tool|用具
+国旗,416,5,place|地方 | mean|指代 | country|国家 | politics|政 | tool|用具
+枕头,412,2,tool|用具 | sleep|睡
+倒影,404,2,lights|光 | trace|痕
+水景,404,2,Scene|景象 | waters|水域
+衬衫,404,5,PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | body|身
+荷花,394,1,FlowerGrass|花草
+蛋糕,382,1,food|食品
+挂毯,382,3,decorate|装饰 | tool|用具 | cover|遮盖
+阳台,381,2,part|部件 | building|建筑物
+茶壶,381,3,drinks|饮品 | tool|用具 | put|放置
+面具,378,2,tool|用具 | pretend|假装
+口罩,378,9,MakeSound|发声 | eat|吃 | PutOn|穿戴 | protect|保护 | mouth|口 | AnimalHuman|动物 | viscera|脏 | part|部件 | tool|用具
+树篱,372,3,fittings|配件 | building|建筑物 | obstruct|阻止
+刀片,371,7,hair|毛 | tool|用具 | cut|切削 | split|破开 | human|人 | part|部件 | sharp|利
+叶片,371,5,hair|毛 | machine|机器 | part|部件 | physiology|生理学 | plant|植物
+纪念碑,367,4,human|人 | commemorate|示思念 | die|死 | facilities|设施
+武士,364,10,male|男 | royal|皇 | defend|防守 | military|军 | brave|勇 | past|过去 | army|军队 | human|人 | Japan|日本 | fight|争斗
+窗户,364,3,part|部件 | building|建筑物 | eye|眼
+舞者,357,4,Occupation|职位 | perform|表演 | human|人 | entertainment|艺
+事件,355,1,fact|事情
+旅馆,347,6,reside|住下 | eat|吃 | InstitutePlace|场所 | TakeCare|照料 | tour|旅游 | recreation|娱乐
+边缘,337,3,inanimate|无生物 | edge|边 | part|部件
+院子,335,2,part|部件 | building|建筑物
+原木,335,1,wood|木
+木偶,331,2,tool|用具 | recreation|娱乐
+出口,329,12,place|地方 | building|建筑物 | country|国家 | location|位置 | commerce|商业 | foreign|外国 | sell|卖 | politics|政 | mouth|口 | GoInto|进入 | GoOut|出去 | speak|说
+观众,321,2,human|人 | look|看
+围栏,318,3,foster|饲养 | livestock|牲畜 | facilities|设施
+带子,318,8,record|记录 | fasten|拴连 | PutOn|穿戴 | fittings|配件 | linear|线 | clothing|衣物 | decorate|装饰 | tool|用具
+烟火,315,6,fire|火 | congratulate|祝贺 | WhileAway|消闲 | processed|已加工 | edible|食物 | tool|用具
+棕色,307,1,RedBrown|赭
+设备,300,1,implement|器具
+队列,299,3,linear|线 | InSequence|有序 | shape|物形
+植被,297,1,plant|植物
+剧院,291,3,InstitutePlace|场所 | perform|表演 | entertainment|艺
+菜单,289,6,record|记录 | Name|姓名 | information|信息 | document|文书 | computer|电脑 | edible|食物
+壁画,289,1,image|图像
+房子,282,1,house|房屋
+长凳,282,3,furniture|家具 | LengthLong|长 | sit|坐蹲
+特技,280,5,act|行动 | Ability|能力 | fact|事情 | special|特别 | human|人
+电话,280,6,communicate|交流 | fact|事情 | LengthLong|长 | symbol|符号 | DistanceValue|距离值 | tool|用具
+棺材,278,6,die|死 | body|身 | human|人 | part|部件 | tool|用具 | store|保存
+涂鸦,277,6,trace|痕 | character|文字 | write|写 | rash|莽 | draw|画 | image|图像
+水平,272,3,entity|实体 | horizontal|横 | Rank|等级
+投影,270,1,display|展示
+餐厅,268,4,eat|吃 | InstitutePlace|场所 | room|房间 | commerce|商业
+鸽子,267,1,bird|禽
+磨坊,266,3,produce|制造 | InstitutePlace|场所 | industrial|工
+护目镜,265,3,protect|保护 | tool|用具 | eye|眼
+墨镜,265,5,protect|保护 | PutOn|穿戴 | tool|用具 | look|看 | eye|眼
+星星,263,2,celestial|天体 | shape|物形
+筷子,261,5,eat|吃 | RelatingToCountry|与特定国家相关 | edible|食物 | tool|用具 | China|中国
+市场,259,7,commerce|商业 | artifact|人工物 | InstitutePlace|场所 | sell|卖 | buy|买 | Circumstances|境况 | securities|证券
+电脑,247,1,computer|电脑
+混凝土,247,2,material|材料 | build|建造
+机器人,245,2,automatic|自动 | implement|器具
+小号,245,2,MusicTool|乐器 | small|小
+文件夹,244,3,tool|用具 | store|保存 | document|文书
+零售,238,3,few|少 | sell|卖 | fact|事情
+灌木,236,1,tree|树
+蒸汽,231,1,gas|气
+遮阳伞,230,5,celestial|天体 | obstruct|阻止 | lights|光 | ResultFrom|缘于 | tool|用具
+手机,226,6,communicate|交流 | able|能 | bring|携带 | PatternValue|样式值 | symbol|符号 | tool|用具
+书法,224,2,method|方法 | write|写
+地区,224,3,place|地方 | part|部件 | district|区
+比例,221,2,Rate|比率 | Quantity|数量
+中心,220,9,location|位置 | InstitutePlace|场所 | important|重要 | entity|实体 | heart|心 | part|部件 | affairs|事务 | specific|特定 | centre|中位
+头饰,220,3,decorate|装饰 | tool|用具 | PutOn|穿戴
+锤子,218,2,tool|用具 | beat|打
+火炬,218,3,lighting|点燃 | illuminate|照射 | tool|用具
+光源,218,2,lights|光 | Source|来源
+气球,218,3,round|圆 | tool|用具 | recreation|娱乐
+瓷砖,217,4,material|材料 | part|部件 | building|建筑物 | base|根
+日光,216,3,lights|光 | celestial|天体 | ResultFrom|缘于
+戏法,215,1,shows|表演物
+地下室,214,5,location|位置 | land|陆地 | situated|处于 | beneath|下 | facilities|设施
+摩天大楼,214,2,house|房屋 | high|高
+大理石,214,1,stone|土石
+棋盘,209,3,part|部件 | tool|用具 | recreation|娱乐
+大炮,200,5,human|人 | firing|射击 | military|军 | weapon|武器 | boast|夸大
+演员,196,4,Occupation|职位 | perform|表演 | human|人 | entertainment|艺
+架子,195,10,Posture|姿势 | bone|骨 | affected|矫揉造作 | Grace|典雅 | thing|万物 | AnimalHuman|动物 | put|放置 | human|人 | part|部件 | tool|用具
+车轮,195,3,part|部件 | LandVehicle|车 | leg|腿
+竞技场,194,3,sport|体育 | compete|比赛 | facilities|设施
+蓄水池,192,3,store|保存 | facilities|设施 | water|水
+灯柱,191,5,route|道路 | PropUp|支撑 | illuminate|照射 | tool|用具 | facilities|设施
+骨架,189,5,bone|骨 | thing|万物 | AnimalHuman|动物 | part|部件 | physiology|生理学
+城市公园,187,3,tour|旅游 | WhileAway|消闲 | facilities|设施
+化石,187,1,stone|土石
+夹板,186,3,tool|用具 | fix|定住 | medical|医
+屏障,184,2,protect|保护 | facilities|设施
+烤箱,179,3,cook|烹调 | tool|用具 | dry|干燥
+标尺,177,5,weapon|武器 | part|部件 | measure|测量 | military|军 | tool|用具
+珠宝,175,1,treasure|珍宝
+袋子,175,5,NounUnit|名量 | inanimate|无生物 | wrap|包扎 | put|放置 | tool|用具
+卡片,174,1,account|簿册
+和服,174,2,clothing|衣物 | Japan|日本
+硬币,173,2,metal|金属 | money|货币
+动物园,173,6,public|共 | animal|兽 | WhileAway|消闲 | tour|旅游 | display|展示 | facilities|设施
+耳环,172,6,human|人 | PutOn|穿戴 | listen|听 | decorate|装饰 | part|部件 | tool|用具
+樱花,172,1,FlowerGrass|花草
+明信片,170,3,tool|用具 | letter|信件 | write|写
+小贩,170,4,human|人 | Occupation|职位 | sell|卖 | commerce|商业
+地标,170,4,place|地方 | part|部件 | edge|边 | mark|标志
+橱窗,169,5,commerce|商业 | InstitutePlace|场所 | part|部件 | tool|用具 | display|展示
+乐队,169,4,community|团体 | perform|表演 | music|音乐 | entertainment|艺
+斧头,169,5,head|头 | cut|切削 | split|破开 | part|部件 | tool|用具
+投影仪,167,2,tool|用具 | display|展示
+用具,167,1,implement|器具
+武术,166,3,sport|体育 | knowledge|知识 | China|中国
+笼子,164,4,detain|扣住 | tool|用具 | store|保存 | put|放置
+运河,164,2,linear|线 | waters|水域
+总部,163,6,commerce|商业 | InstitutePlace|场所 | handle|处理 | affairs|事务 | part|部件 | economy|经济
+街道,162,3,place|地方 | route|道路 | ResidentialArea|居民区
+大帐篷,160,2,tool|用具 | cover|遮盖
+操场,160,6,drill|练习 | education|教育 | exercise|锻炼 | recreation|娱乐 | military|军 | facilities|设施
+坟墓,159,6,die|死 | body|身 | human|人 | part|部件 | bury|埋入 | facilities|设施
+唱歌,159,1,sing|唱
+地铁,158,12,material|材料 | VehicleGo|驶 | location|位置 | LandVehicle|车 | route|道路 | linear|线 | metal|金属 | land|陆地 | human|人 | transport|运送 | beneath|下 | facilities|设施
+飞机,158,1,aircraft|飞行器
+赌场,158,2,InstitutePlace|场所 | gamble|赌博
+美人鱼,157,2,humanized|拟人 | female|女
+笔记本电脑,154,4,PatternValue|样式值 | able|能 | computer|电脑 | bring|携带
+美食,153,2,edible|食物 | GoodTaste|好吃
+糖衣,153,4,medicine|药物 | PackingValue|外包装值 | material|材料 | sweet|甜
+风扇,151,4,produce|制造 | tool|用具 | cool|制冷 | wind|风
+渡船,150,1,ship|船
+风景,148,2,Scene|景象 | inanimate|无生物
+水族馆,148,4,InstitutePlace|场所 | fish|鱼 | WhileAway|消闲 | display|展示
+纺织,148,1,produce|制造
+桌面,148,5,software|软件 | put|放置 | furniture|家具 | part|部件 | head|头
+抽屉,146,3,furniture|家具 | part|部件 | put|放置
+步枪,146,3,firing|射击 | military|军 | weapon|武器
+扇子,145,4,produce|制造 | tool|用具 | cool|制冷 | wind|风
+舞池,144,4,perform|表演 | recreation|娱乐 | entertainment|艺 | facilities|设施
+唱诗班,143,3,community|团体 | sing|唱 | religion|宗教
+口琴,143,1,MusicTool|乐器
+橡皮艇,141,1,ship|船
+木筏,141,1,ship|船
+液体,140,2,physics|物理 | liquid|液
+电影院,138,6,shows|表演物 | InstitutePlace|场所 | entertainment|艺 | produce|制造 | display|展示 | TakePicture|拍摄
+吊灯,138,2,illuminate|照射 | tool|用具
+桅杆,137,2,part|部件 | ship|船
+艺术展,137,4,display|展示 | image|图像 | entertainment|艺 | fact|事情
+学生,136,6,endorse|拥护 | InstitutePlace|场所 | education|教育 | human|人 | teach|教 | study|学习
+烤盘,136,3,cook|烹调 | tool|用具 | dry|干燥
+狮子,136,1,beast|走兽
+玻璃墙,135,3,part|部件 | skin|皮 | building|建筑物
+建筑物,134,1,building|建筑物
+月亮,133,1,celestial|天体
+地铁站,132,6,load|装载 | artifact|人工物 | LandVehicle|车 | TakeAway|搬动 | human|人 | facilities|设施
+警卫,131,8,defend|防守 | protect|保护 | guarantee|保证 | Occupation|职位 | safe|安 | human|人 | organization|组织 | police|警
+饮料,131,1,drinks|饮品
+弯刀,130,3,cut|切削 | tool|用具 | split|破开
+店面,129,5,commerce|商业 | InstitutePlace|场所 | sell|卖 | buy|买 | part|部件
+胸部,129,4,AnimalHuman|动物 | physiology|生理学 | part|部件 | body|身
+板条箱,129,2,tool|用具 | put|放置
+座位,127,2,location|位置 | sit|坐蹲
+表面,125,5,external|外 | shallow|浅 | thing|万物 | part|部件 | skin|皮
+材料,125,4,Standard|标准 | human|人 | material|材料 | InfoElement|信息元素
+太阳帽,124,5,PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | head|头
+篮子,123,4,put|放置 | inanimate|无生物 | tool|用具 | NounUnit|名量
+夜市,122,7,commerce|商业 | night|夜 | InstitutePlace|场所 | sell|卖 | buy|买 | day|日 | time|时间
+水泥,122,2,material|材料 | build|建造
+支票,122,3,finance|金融 | bill|票据 | wealth|钱财
+浴室,122,7,room|房间 | commerce|商业 | wash|洗涤 | InstitutePlace|场所 | AnimalHuman|动物 | part|部件 | body|身
+检查,122,3,check|查 | medical|医 | diagnose|诊察
+厨房,122,2,cook|烹调 | room|房间
+杯子,121,3,drinks|饮品 | tool|用具 | put|放置
+烟雾,121,1,CloudMist|云雾
+音乐,119,1,music|音乐
+球拍,118,1,SportTool|运动器材
+项链,118,3,decorate|装饰 | tool|用具 | PutOn|穿戴
+篝火,118,1,fire|火
+火车,117,6,material|材料 | VehicleGo|驶 | LandVehicle|车 | route|道路 | linear|线 | metal|金属
+天窗,117,3,part|部件 | building|建筑物 | eye|眼
+开花,116,2,pregnant|怀孕 | plant|植物
+教堂,114,2,InstitutePlace|场所 | religion|宗教
+纸巾,114,2,wipe|擦拭 | tool|用具
+书桌,114,2,furniture|家具 | put|放置
+昆虫,114,1,InsectWorm|虫
+溜冰场,113,4,sport|体育 | exercise|锻炼 | compete|比赛 | facilities|设施
+风筝,112,2,tool|用具 | recreation|娱乐
+垃圾箱,111,3,waste|废物 | tool|用具 | put|放置
+宠物,111,3,livestock|牲畜 | recreation|娱乐 | domesticated|家养
+梯子,111,2,tool|用具 | GoUp|上去
+空间,110,2,space|空间 | sky|空域
+天鹅,110,1,bird|禽
+球棒,109,3,sport|体育 | SportTool|运动器材 | baseball|棒球
+水坑,109,2,planar|面 | waters|水域
+货车,108,9,material|材料 | VehicleGo|驶 | automatic|自动 | LandVehicle|车 | route|道路 | linear|线 | metal|金属 | physical|物质 | transport|运送
+战士,108,6,endeavour|卖力 | army|军队 | affairs|事务 | human|人 | military|军 | fight|争斗
+金鱼,108,2,fish|鱼 | recreation|娱乐
+货币,107,3,finance|金融 | commerce|商业 | money|货币
+兔子,107,1,livestock|牲畜
+游泳,107,1,swim|游
+夹克衫,107,5,PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | body|身
+车辆,106,2,LandVehicle|车 | mass|众
+微笑,106,1,laugh|笑
+桌布,105,2,tool|用具 | cover|遮盖
+海盗,104,4,human|人 | guilty|有罪 | rob|抢 | waters|水域
+轨道,102,2,route|道路 | process|过程
+广告,101,3,information|信息 | commerce|商业 | disseminate|传播
+起重机,101,3,lift|提升 | machine|机器 | industrial|工
+铅笔,100,3,draw|画 | tool|用具 | write|写
+校园,100,5,InstitutePlace|场所 | education|教育 | part|部件 | teach|教 | study|学习
+电视,100,8,ProperName|专 | shows|表演物 | information|信息 | institution|机构 | disseminate|传播 | tool|用具 | image|图像 | look|看
+婴儿车,99,6,child|少儿 | LandVehicle|车 | push|推 | walk|走 | human|人 | study|学习
+刷子,98,2,wipe|擦拭 | tool|用具
+树枝,98,4,part|部件 | physiology|生理学 | limb|肢 | plant|植物
+蔬菜,98,3,eat|吃 | part|部件 | vegetable|蔬菜
+潜水,98,4,GoDown|下去 | beneath|下 | location|位置 | waters|水域
+沙雕,98,3,cubic|体 | image|图像 | carve|雕刻
+生长,97,1,grow|成长
+建筑师,97,3,human|人 | plan|计划 | Occupation|职位
+光盘,97,2,record|记录 | tool|用具
+水壶,96,5,liquid|液 | water|水 | put|放置 | WarmUp|加热 | tool|用具
+饮品,96,1,drinks|饮品
+隧道,96,1,route|道路
+照明设备,95,2,illuminate|照射 | facilities|设施
+晒衣绳,95,4,clothing|衣物 | tool|用具 | put|放置 | dry|干燥
+矿物质,95,3,mine|矿 | inanimate|无生物 | original|原
+公交车,95,8,public|共 | VehicleGo|驶 | automatic|自动 | LandVehicle|车 | vehicle|交通工具 | fact|事情 | human|人 | transport|运送
+丝带,95,4,clothing|衣物 | PutOn|穿戴 | fittings|配件 | decorate|装饰
+链条,93,3,linear|线 | fasten|拴连 | tool|用具
+外套,92,5,PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | body|身
+芭蕾舞,92,3,recreation|娱乐 | entertainment|艺 | fact|事情
+橙子,92,1,fruit|水果
+彩虹,92,1,CloudMist|云雾
+管子,92,2,material|材料 | building|建筑物
+洞穴,92,3,part|部件 | land|陆地 | mouth|口
+橙色,92,1,yellow|黄
+书架,91,3,publications|书刊 | tool|用具 | put|放置
+停车场,91,4,CeaseCauseTOMove|终止他移 | LandVehicle|车 | put|放置 | facilities|设施
+斗篷,91,5,arm|臂 | neg|否 | contain|包含 | clothing|衣物 | part|部件
+饲料,91,4,animal|兽 | livestock|牲畜 | physical|物质 | feed|喂
+酒店,90,9,reside|住下 | commerce|商业 | eat|吃 | InstitutePlace|场所 | TakeCare|照料 | tour|旅游 | recreation|娱乐 | alcohol|酒 | drink|喝
+塑料,90,2,material|材料 | tool|用具
+裂纹,88,3,split|破开 | forming|形成 | location|位置
+火焰,88,1,fire|火
+短信,88,2,information|信息 | LengthShort|短
+鲤鱼,87,1,fish|鱼
+商场,87,2,community|团体 | commerce|商业
+爆竹,87,3,congratulate|祝贺 | tool|用具 | WhileAway|消闲
+游戏机,87,2,tool|用具 | recreation|娱乐
+领袖,87,2,human|人 | official|官
+牧师,87,3,human|人 | Occupation|职位 | religion|宗教
+鱼塘,86,3,fish|鱼 | foster|饲养 | facilities|设施
+野餐,86,5,external|外 | location|位置 | eat|吃 | fact|事情 | house|房屋
+凉鞋,86,5,PutOn|穿戴 | foot|脚 | clothing|衣物 | human|人 | part|部件
+手镯,86,3,decorate|装饰 | tool|用具 | PutOn|穿戴
+朝向,85,1,facing|朝向
+棒球,85,6,sport|体育 | fact|事情 | round|圆 | SportTool|运动器材 | baseball|棒球 | exercise|锻炼
+手套,85,5,PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | hand|手
+星云,84,1,celestial|天体
+磁带,84,2,record|记录 | tool|用具
+银器,83,2,metal|金属 | tool|用具
+胶带,83,3,tool|用具 | wrap|包扎 | electricity|电
+沼泽,83,2,land|陆地 | waters|水域
+漩涡,82,3,liquid|液 | phenomena|现象 | rotate|转动
+扬声器,82,2,tool|用具 | disseminate|传播
+水罐,82,2,tool|用具 | put|放置
+餐巾,81,3,eat|吃 | wipe|擦拭 | tool|用具
+化妆品,81,2,tool|用具 | MakeUp|化妆
+雨衣,81,7,RainSnow|雨雪 | obstruct|阻止 | PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | body|身
+月光,81,3,lights|光 | celestial|天体 | ResultFrom|缘于
+激光,81,2,lights|光 | implement|器具
+公羊,80,2,livestock|牲畜 | male|男
+墓地,80,6,die|死 | body|身 | human|人 | part|部件 | bury|埋入 | facilities|设施
+太阳镜,80,5,protect|保护 | PutOn|穿戴 | tool|用具 | look|看 | eye|眼
+公交车站,80,6,load|装载 | artifact|人工物 | LandVehicle|车 | TakeAway|搬动 | human|人 | facilities|设施
+食堂,79,5,commerce|商业 | eat|吃 | InstitutePlace|场所 | military|军 | facilities|设施
+台球,79,5,sport|体育 | fact|事情 | round|圆 | exercise|锻炼 | SportTool|运动器材
+树干,79,4,body|身 | physiology|生理学 | tree|树 | part|部件
+气泡,78,2,shape|物形 | gas|气
+婴儿,78,2,child|少儿 | human|人
+圣经,78,3,publications|书刊 | ProperName|专 | religion|宗教
+水晶,77,2,material|材料 | treasure|珍宝
+树桩,76,4,body|身 | physiology|生理学 | tree|树 | part|部件
+扫帚,75,2,wipe|擦拭 | tool|用具
+日食,75,4,lights|光 | celestial|天体 | weather|天象 | obstruct|阻止
+国际象棋,74,2,tool|用具 | recreation|娱乐
+平板,74,1,level|平
+横幅,73,3,decorate|装饰 | tool|用具 | mark|标志
+旗帜,73,2,decorate|装饰 | tool|用具
+地平线,73,3,earth|大地 | location|位置 | sky|空域
+挡风玻璃,72,4,LandVehicle|车 | part|部件 | automatic|自动 | eye|眼
+灯具,72,2,illuminate|照射 | tool|用具
+床单,72,3,tool|用具 | cover|遮盖 | sleep|睡
+擀面杖,72,3,press|按压 | cook|烹调 | tool|用具
+西装,71,3,SourceValue|来源值 | clothing|衣物 | Europe|欧洲
+花坛,71,3,FlowerGrass|花草 | planting|栽植 | facilities|设施
+手稿,71,2,original|原 | text|语文
+宇航员,70,4,celestial|天体 | aircraft|飞行器 | human|人 | drive|驾驭
+轮廓,70,3,thing|万物 | part|部件 | bone|骨
+游泳池,70,3,sport|体育 | facilities|设施 | swim|游
+被子,70,3,tool|用具 | cover|遮盖 | sleep|睡
+肉类,70,4,flesh|肉 | part|部件 | livestock|牲畜 | food|食品
+水果,70,1,fruit|水果
+家庭,69,1,family|家庭
+灯塔,68,5,ship|船 | waters|水域 | guide|引导 | illuminate|照射 | facilities|设施
+回车键,68,2,part|部件 | computer|电脑
+信函,68,1,letter|信件
+驳船,68,2,pull|拉 | ship|船
+路障,68,4,AlterLocation|变空间位置 | route|道路 | BlockUp|堵塞 | facilities|设施
+头发,67,3,human|人 | part|部件 | hair|毛
+锅炉,67,3,burn|焚烧 | tool|用具 | WarmUp|加热
+墓碑,66,7,die|死 | body|身 | mark|标志 | human|人 | part|部件 | bury|埋入 | facilities|设施
+校服,66,2,clothing|衣物 | education|教育
+机器,66,1,machine|机器
+藤蔓,66,4,body|身 | physiology|生理学 | plant|植物 | part|部件
+勺子,66,2,TakeOutOfWater|捞起 | tool|用具
+螺旋,66,2,part|部件 | implement|器具
+助力车,65,2,manual|非自动 | LandVehicle|车
+公鸡,65,3,bird|禽 | male|男 | domesticated|家养
+沙子,65,2,stone|土石 | shape|物形
+绳索,64,3,linear|线 | fasten|拴连 | tool|用具
+蜗牛,64,1,InsectWorm|虫
+炸薯条,64,2,cook|烹调 | food|食品
+长笛,64,1,MusicTool|乐器
+绷带,64,4,doctor|医治 | tool|用具 | wrap|包扎 | medical|医
+岩石,64,1,stone|土石
+图案,63,4,Pattern|样式 | produce|制造 | image|图像 | artifact|人工物
+储蓄罐,63,4,put|放置 | tool|用具 | SetAside|留存 | money|货币
+电源线,63,4,linear|线 | material|材料 | electricity|电 | transmit|传送
+款式,63,2,Pattern|样式 | artifact|人工物
+固定装置,62,2,tool|用具 | fix|定住
+领带,62,4,SourceValue|来源值 | fittings|配件 | clothing|衣物 | Europe|欧洲
+甲板,62,2,part|部件 | ship|船
+鼠标,62,2,part|部件 | computer|电脑
+花瓣,61,5,colored|彩 | part|部件 | physiology|生理学 | plant|植物 | reproduce|生殖
+帽子,61,6,PutOn|穿戴 | mark|标志 | clothing|衣物 | human|人 | part|部件 | head|头
+大堂,61,6,room|房间 | reside|住下 | eat|吃 | InstitutePlace|场所 | tour|旅游 | recreation|娱乐
+螺旋桨,60,4,part|部件 | push|推 | aircraft|飞行器 | implement|器具
+棒子,60,6,straight|直 | LengthLong|长 | crop|庄稼 | embryo|胚 | shape|物形 | part|部件
+靴子,59,5,PutOn|穿戴 | foot|脚 | clothing|衣物 | human|人 | part|部件
+示意图,59,2,image|图像 | explain|说明
+储藏柜,59,3,store|保存 | put|放置 | facilities|设施
+珠子,59,5,material|材料 | round|圆 | shape|物形 | treasure|珍宝 | small|小
+星座,58,1,celestial|天体
+面条,58,1,food|食品
+图腾,58,1,mark|标志
+广告牌,58,3,commerce|商业 | facilities|设施 | disseminate|传播
+世界,58,6,place|地方 | celestial|天体 | entity|实体 | part|部件 | delimit|划定 | world|世界
+平底锅,57,2,cook|烹调 | tool|用具
+木材,57,2,material|材料 | wood|木
+厕所,57,2,room|房间 | excrete|排泄
+车窗,57,3,part|部件 | LandVehicle|车 | eye|眼
+复活节,56,4,day|日 | time|时间 | congratulate|祝贺 | festival|节
+开幕式,56,2,begin|起始 | fact|事情
+村庄,56,2,place|地方 | village|乡
+梳妆台,56,2,furniture|家具 | MakeUp|化妆
+镜子,56,4,tool|用具 | human|人 | self|己 | look|看
+围裙,55,6,act|行动 | leg|腿 | PutOn|穿戴 | clothing|衣物 | human|人 | part|部件
+吊扇,55,4,produce|制造 | tool|用具 | cool|制冷 | wind|风
+砖块,55,2,material|材料 | building|建筑物
+牙子,55,3,inanimate|无生物 | edge|边 | part|部件
+布料,55,3,clothing|衣物 | tool|用具 | material|材料
+花草,55,1,FlowerGrass|花草
+卧室,55,2,room|房间 | sleep|睡
+餐刀,55,4,eat|吃 | cut|切削 | tool|用具 | split|破开
+马路,55,1,route|道路
+稻草,55,3,body|身 | crop|庄稼 | part|部件
+皮带,54,4,clothing|衣物 | fittings|配件 | implement|器具 | part|部件
+帐篷,54,2,tool|用具 | reside|住下
+购物袋,54,4,tool|用具 | buy|买 | put|放置 | artifact|人工物
+家用电器,54,3,tool|用具 | electricity|电 | family|家庭
+馅饼,53,1,food|食品
+皇冠,53,6,PutOn|穿戴 | official|官 | clothing|衣物 | human|人 | part|部件 | head|头
+心脏,52,6,circulate|循环 | heart|心 | AnimalHuman|动物 | viscera|脏 | part|部件 | physiology|生理学
+字母表,52,1,symbol|符号
+卫生纸,52,3,material|材料 | wipe|擦拭 | excrete|排泄
+马蹄铁,52,6,material|材料 | fix|定住 | foot|脚 | livestock|牲畜 | part|部件 | tool|用具
+杂志,52,2,publications|书刊 | regular|定期
+显示器,52,3,part|部件 | display|展示 | computer|电脑
+漫步,52,2,idle|闲 | walk|走
+商务,52,4,affairs|事务 | sell|卖 | buy|买 | commerce|商业
+计算机,52,1,computer|电脑
+小船,51,1,ship|船
+雕塑家,51,3,human|人 | Occupation|职位 | carve|雕刻
+脚手架,51,2,build|建造 | facilities|设施
+按键,51,2,part|部件 | tool|用具
+钥匙,51,3,shut|关闭 | tool|用具 | open|打开
+瀑布,50,3,fast|快 | flow|流 | water|水
+香烟,50,2,CloudMist|云雾 | tobacoo|烟草
+结霜,50,1,StateChange|态变
+冰雕,50,4,ice|冰 | image|图像 | carve|雕刻 | fact|事情
+书店,50,5,commerce|商业 | publications|书刊 | InstitutePlace|场所 | sell|卖 | buy|买
+洗衣房,50,4,clothing|衣物 | InstitutePlace|场所 | commerce|商业 | wash|洗涤
+灰尘,50,1,waste|废物
+胸针,49,3,decorate|装饰 | tool|用具 | PutOn|穿戴
+俱乐部,49,6,literature|文 | associate|交往 | sport|体育 | InstitutePlace|场所 | entertainment|艺 | recreation|娱乐
+颜色,48,8,material|材料 | Color|颜色 | AnimalHuman|动物 | physical|物质 | AlterColor|变颜色 | human|人 | Countenance|表情 | severe|严厉
+空手道,48,4,sport|体育 | exercise|锻炼 | boxing|拳击 | fact|事情
+街角,48,3,angular|角 | route|道路 | location|位置
+电动,48,3,CauseToDo|使动 | PerformanceValue|性能值 | electricity|电
+集会,47,9,commerce|商业 | ShowEmotion|表示情感 | InstitutePlace|场所 | sell|卖 | buy|买 | fact|事情 | politics|政 | ComeTogether|集聚 | extensive|泛
+调色板,47,3,tool|用具 | Color|颜色 | adjust|调整
+车牌,47,2,LandVehicle|车 | mark|标志
+咖啡杯,46,3,drinks|饮品 | tool|用具 | put|放置
+记分板,46,6,record|记录 | express|表示 | accomplishment|成绩 | symbol|符号 | tool|用具 | compete|比赛
+住宅,46,2,house|房屋 | reside|住下
+网站,46,5,own|有 | InfoCarrier|信息载体 | document|文书 | computer|电脑 | internet|因特网
+围巾,46,5,PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | head|头
+公寓,46,1,house|房屋
+场景,45,4,place|地方 | shows|表演物 | Occasion|场面 | group|群体
+粉笔,45,3,draw|画 | tool|用具 | write|写
+夜总会,45,3,InstitutePlace|场所 | WhileAway|消闲 | commerce|商业
+合影,44,3,group|群体 | image|图像 | TakePicture|拍摄
+战车,44,3,military|军 | weapon|武器 | LandVehicle|车
+作者,44,3,literature|文 | compile|编辑 | human|人
+军队,44,2,military|军 | army|军队
+石膏,44,6,material|材料 | medical|医 | bone|骨 | disease|疾病 | break|折断 | tool|用具
+杂耍,44,1,shows|表演物
+咖啡,44,2,drinks|饮品 | material|材料
+插花,44,4,FlowerGrass|花草 | arrange|安排 | mixed|杂 | mix|混合
+工作,43,7,engage|从事 | alive|活着 | Occupation|职位 | fact|事情 | affairs|事务 | do|做 | earn|赚
+茶几,43,2,furniture|家具 | put|放置
+肉汤,43,3,cook|烹调 | StateLiquid|液态 | food|食品
+棒棒糖,43,2,food|食品 | sweet|甜
+鸟舍,43,3,bird|禽 | foster|饲养 | facilities|设施
+尾巴,43,9,tail|尾 | vehicle|交通工具 | fact|事情 | AnimalHuman|动物 | surplus|剩余 | human|人 | part|部件 | physiology|生理学 | follow|跟随
+运动衫,43,4,clothing|衣物 | PutOn|穿戴 | exercise|锻炼 | WhileAway|消闲
+台灯,43,2,illuminate|照射 | tool|用具
+食品,42,1,edible|食物
+火箭,42,2,shoot|发射 | aircraft|飞行器
+纸币,42,3,finance|金融 | commerce|商业 | money|货币
+谷物,42,3,edible|食物 | crop|庄稼 | material|材料
+悬崖,42,5,steep|陡 | land|陆地 | protruding|凸 | part|部件 | skin|皮
+扶手椅,42,2,furniture|家具 | sit|坐蹲
+刺绣,42,3,decorate|装饰 | fasten|拴连 | tool|用具
+杂草,42,2,FlowerGrass|花草 | wild|野生
+机枪,41,3,firing|射击 | military|军 | weapon|武器
+调味品,41,3,material|材料 | Taste|味道 | adjust|调整
+恐龙,41,2,past|过去 | beast|走兽
+酒精,41,1,chemical|化学物
+士兵,41,4,human|人 | military|军 | fight|争斗 | army|军队
+棒球帽,40,5,PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | head|头
+面包,40,1,food|食品
+蛋卷,40,1,food|食品
+餐具,40,2,eat|吃 | tool|用具
+玫瑰,40,1,FlowerGrass|花草
+摩托艇,40,1,ship|船
+汤碗,40,5,food|食品 | tool|用具 | put|放置 | cook|烹调 | StateLiquid|液态
+地球,40,3,place|地方 | earth|大地 | world|世界
+鹦鹉,39,1,bird|禽
+脚印,39,3,trace|痕 | SelfMove|自移 | SetAside|留存
+饼干,39,1,food|食品
+包装纸,39,2,material|材料 | wrap|包扎
+体育场,39,4,sport|体育 | exercise|锻炼 | compete|比赛 | facilities|设施
+鲸鱼,39,2,beast|走兽 | swim|游
+纸杯,39,4,drinks|饮品 | tool|用具 | material|材料 | put|放置
+小孩,38,2,child|少儿 | human|人
+学步,38,2,walk|走 | study|学习
+人行天桥,38,1,route|道路
+喷壶,38,3,tool|用具 | spray|洒下 | liquid|液
+赤膊,37,7,naked|赤裸 | half|半 | upper|上 | become|成为 | human|人 | part|部件 | body|身
+珍珠,37,2,material|材料 | treasure|珍宝
+卡丁车,37,3,LandVehicle|车 | tool|用具 | WhileAway|消闲
+仪式,37,3,formal|正式 | ComeTogether|集聚 | fact|事情
+收据,36,2,bill|票据 | expenditure|费用
+枫叶,36,4,hair|毛 | part|部件 | physiology|生理学 | plant|植物
+艺术家,36,2,human|人 | entertainment|艺
+亚麻,36,2,material|材料 | crop|庄稼
+火坑,36,1,mishap|劫难
+碎石,36,2,incomplete|缺 | stone|土石
+电池,36,3,produce|制造 | tool|用具 | electricity|电
+果汁,36,1,drinks|饮品
+极光,36,1,lights|光
+眼镜,36,3,PutOn|穿戴 | tool|用具 | look|看
+软管,35,2,material|材料 | linear|线
+棕榈树,35,1,tree|树
+雪人,35,2,human|人 | RainSnow|雨雪
+玻璃板,35,3,part|部件 | building|建筑物 | eye|眼
+芦苇,34,2,FlowerGrass|花草 | material|材料
+牙签,34,5,mouth|口 | AnimalHuman|动物 | part|部件 | tool|用具 | clean|使净
+玩偶,34,2,tool|用具 | recreation|娱乐
+便士,34,5,commerce|商业 | money|货币 | UK|英国 | Unit|单位 | finance|金融
+宝座,34,3,sit|坐蹲 | furniture|家具 | royal|皇
+辣椒,34,4,eat|吃 | part|部件 | embryo|胚 | vegetable|蔬菜
+翅膀,34,5,bird|禽 | aircraft|飞行器 | part|部件 | physiology|生理学 | wing|翅
+拖鞋,34,5,PutOn|穿戴 | foot|脚 | clothing|衣物 | human|人 | part|部件
+波浪,33,2,shape|物形 | water|水
+家具,33,1,furniture|家具
+椭圆形,33,1,round|圆
+灯罩,33,3,part|部件 | tool|用具 | illuminate|照射
+仓库,33,3,store|保存 | put|放置 | facilities|设施
+船屋,33,1,ship|船
+电子游戏,33,2,WhileAway|消闲 | fact|事情
+麦片,33,1,food|食品
+剧场,33,3,InstitutePlace|场所 | perform|表演 | entertainment|艺
+向日葵,33,1,crop|庄稼
+星系,32,1,celestial|天体
+记录,32,9,record|记录 | sport|体育 | Distance|距离 | accomplishment|成绩 | SelfMove|自移 | BestQuality|最佳 | text|语文 | human|人 | compete|比赛
+浴缸,32,4,tool|用具 | water|水 | put|放置 | wash|洗涤
+出售,32,3,inanimate|无生物 | sell|卖 | entertainment|艺
+汽缸,32,3,LandVehicle|车 | part|部件 | automatic|自动
+会议厅,32,5,engage|从事 | room|房间 | fact|事情 | discuss|商讨 | ComeTogether|集聚
+螺母,32,4,part|部件 | fix|定住 | implement|器具 | fasten|拴连
+脚凳,32,2,furniture|家具 | sit|坐蹲
+豆子,32,4,eat|吃 | part|部件 | embryo|胚 | vegetable|蔬菜
+大腿,32,4,AnimalHuman|动物 | physiology|生理学 | part|部件 | leg|腿
+鼻子,32,7,smell|闻 | mouth|口 | AnimalHuman|动物 | viscera|脏 | part|部件 | physiology|生理学 | respire|呼吸
+跳蚤市场,31,6,commerce|商业 | artifact|人工物 | InstitutePlace|场所 | sell|卖 | buy|买 | used|旧
+碎片,31,3,incomplete|缺 | physical|物质 | part|部件
+电车,31,9,public|共 | VehicleGo|驶 | automatic|自动 | LandVehicle|车 | vehicle|交通工具 | fact|事情 | human|人 | transport|运送 | electricity|电
+风衣,31,6,obstruct|阻止 | wind|风 | PutOn|穿戴 | clothing|衣物 | human|人 | part|部件
+头盔,31,6,PutOn|穿戴 | protect|保护 | clothing|衣物 | human|人 | part|部件 | head|头
+轮式,31,5,own|有 | leg|腿 | LandVehicle|车 | PerformanceValue|性能值 | part|部件
+蜘蛛,31,1,InsectWorm|虫
+交通,31,7,VehicleGo|驶 | vehicle|交通工具 | fact|事情 | transmit|传送 | letter|信件 | SelfMove|自移 | human|人
+别针,31,5,fasten|拴连 | PutOn|穿戴 | fix|定住 | decorate|装饰 | tool|用具
+猫头鹰,30,1,bird|禽
+纸牌,30,3,tool|用具 | recreation|娱乐 | gamble|赌博
+肖像,30,2,human|人 | image|图像
+圆形,30,1,round|圆
+电影海报,30,4,shows|表演物 | produce|制造 | readings|读物 | TakePicture|拍摄
+奶昔,30,1,drinks|饮品
+自行车,30,2,manual|非自动 | LandVehicle|车
+排气,30,1,excrete|排泄
+面食,30,1,food|食品
+黑板,29,2,tool|用具 | write|写
+保龄球,29,5,sport|体育 | fact|事情 | round|圆 | exercise|锻炼 | SportTool|运动器材
+吊床,29,3,furniture|家具 | hang|悬挂 | sleep|睡
+飞镖,29,4,sport|体育 | exercise|锻炼 | SportTool|运动器材 | fact|事情
+铁道,29,5,material|材料 | LandVehicle|车 | route|道路 | linear|线 | metal|金属
+乘客,29,2,human|人 | TakeVehicle|搭乘
+粉末,29,1,shape|物形
+盆景,29,2,FlowerGrass|花草 | decorate|装饰
+泳装,29,6,PutOn|穿戴 | swim|游 | clothing|衣物 | human|人 | part|部件 | body|身
+水藻,29,1,AlgaeFungi|低植
+草帽,29,5,PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | head|头
+现金,29,3,finance|金融 | commerce|商业 | money|货币
+按钮,28,2,part|部件 | tool|用具
+飞机库,28,3,aircraft|飞行器 | store|保存 | facilities|设施
+弄脏,28,1,pollute|使脏
+建筑工地,28,4,location|位置 | build|建造 | facilities|设施 | industrial|工
+啦啦队,28,4,sport|体育 | urge|促使 | community|团体 | compete|比赛
+干草,28,2,FlowerGrass|花草 | dried|干
+啤酒,28,1,alcohol|酒
+罐子,28,5,liquid|液 | NounUnit|名量 | inanimate|无生物 | put|放置 | tool|用具
+高速公路,28,3,AlterLocation|变空间位置 | route|道路 | fast|快
+隐蔽处,28,2,hide|藏匿 | location|位置
+马车,27,2,manual|非自动 | LandVehicle|车
+账单,27,2,bill|票据 | expenditure|费用
+驯鹿,27,1,beast|走兽
+苹果,27,10,communicate|交流 | able|能 | fruit|水果 | computer|电脑 | bring|携带 | PatternValue|样式值 | SpeBrand|特定牌子 | reproduce|生殖 | tool|用具 | tree|树
+巡游,27,2,idle|闲 | walk|走
+地形,27,2,earth|大地 | Form|形状
+射箭,27,6,sport|体育 | fact|事情 | exercise|锻炼 | firing|射击 | military|军 | weapon|武器
+锥形,27,1,pointed|尖
+女演员,27,5,Occupation|职位 | entertainment|艺 | female|女 | human|人 | perform|表演
+羽毛,27,3,hair|毛 | part|部件 | bird|禽
+画架,27,5,Angle|角度 | adjust|调整 | PropUp|支撑 | draw|画 | tool|用具
+甲虫,26,1,InsectWorm|虫
+心形,26,1,FormValue|形状值
+红灯,26,6,block|拦住 | information|信息 | vehicle|交通工具 | human|人 | illuminate|照射 | tool|用具
+轮胎,26,3,part|部件 | LandVehicle|车 | leg|腿
+肥皂,26,2,tool|用具 | wash|洗涤
+运动员,26,3,sport|体育 | exercise|锻炼 | human|人
+油炸,26,1,cook|烹调
+织布机,26,3,weave|辫编 | machine|机器 | industrial|工
+牛肉,26,4,flesh|肉 | part|部件 | livestock|牲畜 | food|食品
+搪瓷,26,2,material|材料 | decorate|装饰
+扑克牌,26,3,tool|用具 | recreation|娱乐 | gamble|赌博
+洋葱,26,4,eat|吃 | body|身 | vegetable|蔬菜 | part|部件
+面粉,26,3,edible|食物 | crop|庄稼 | material|材料
+旅游景点,26,4,Scene|景象 | tour|旅游 | place|地方 | famous|著名
+沥青,26,7,material|材料 | cover|遮盖 | route|道路 | house|房屋 | build|建造 | part|部件 | head|头
+公文包,25,3,tool|用具 | document|文书 | put|放置
+游艇,25,2,WhileAway|消闲 | ship|船
+更衣室,25,2,room|房间 | MakeUp|化妆
+路灯,25,3,illuminate|照射 | route|道路 | facilities|设施
+排水沟,25,4,drain|排出 | facilities|设施 | dirty|龊 | water|水
+睡衣,25,3,clothing|衣物 | PutOn|穿戴 | sleep|睡
+圣诞树,25,3,decorate|装饰 | congratulate|祝贺 | tree|树
+旅游,25,1,tour|旅游
+眼泪,25,4,AnimalHuman|动物 | physiology|生理学 | BodyFluid|体液 | part|部件
+大陆,24,6,place|地方 | ProperName|专 | Taiwan|台湾 | politics|政 | earth|大地 | China|中国
+广播,24,2,information|信息 | disseminate|传播
+警告,24,6,mean|指代 | dangerous|危 | information|信息 | persuade|劝说 | Circumstances|境况 | tell|告诉
+种马,24,2,livestock|牲畜 | male|男
+耳机,24,2,listen|听 | tool|用具
+烛台,23,3,illuminate|照射 | tool|用具 | put|放置
+天使,23,1,humanized|拟人
+全景,23,3,Scene|景象 | inanimate|无生物 | complete|整
+磁铁,23,2,metal|金属 | attract|吸引
+纪念品,23,2,commemorate|示思念 | artifact|人工物
+配料,23,2,mix|混合 | material|材料
+行星,23,1,celestial|天体
+坐垫,23,4,furniture|家具 | inlay|嵌入 | tool|用具 | sit|坐蹲
+尿壶,23,4,tool|用具 | StateLiquid|液态 | excrement|排泄物 | put|放置
+鸟笼,23,3,detain|扣住 | tool|用具 | bird|禽
+护照,23,3,tour|旅游 | document|文书 | prove|证明
+牛仔裤,23,5,leg|腿 | PutOn|穿戴 | clothing|衣物 | human|人 | part|部件
+民间舞蹈,23,1,shows|表演物
+遥控器,23,3,fittings|配件 | control|控制 | implement|器具
+厨房用具,23,2,cook|烹调 | tool|用具
+草丛,23,1,FlowerGrass|花草
+毛衣,22,5,PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | body|身
+空间站,22,4,celestial|天体 | aircraft|飞行器 | fly|飞 | facilities|设施
+双胞胎,22,3,human|人 | mass|众 | family|家庭
+科学,22,2,consistent|有条理 | knowledge|知识
+仙女,22,2,humanized|拟人 | female|女
+行李,22,3,tour|旅游 | bring|携带 | artifact|人工物
+酸奶,22,1,food|食品
+指挥官,22,5,army|军队 | official|官 | human|人 | military|军 | fight|争斗
+挂钟,21,3,tool|用具 | time|时间 | tell|告诉
+篮球,21,6,basketball|篮球 | sport|体育 | fact|事情 | round|圆 | SportTool|运动器材 | exercise|锻炼
+类型,21,3,entity|实体 | Attribute|属性 | Kind|类型
+炉子,21,3,burn|焚烧 | tool|用具 | WarmUp|加热
+窗框,21,4,part|部件 | building|建筑物 | bone|骨 | eye|眼
+剃须刀,21,5,hair|毛 | cut|切削 | human|人 | part|部件 | tool|用具
+镜头,21,6,Scene|景象 | inanimate|无生物 | part|部件 | tool|用具 | image|图像 | TakePicture|拍摄
+聚会,21,4,meet|会面 | ComeTogether|集聚 | recreation|娱乐 | fact|事情
+缝纫机,21,2,fasten|拴连 | tool|用具
+厨师,21,3,human|人 | cook|烹调 | Occupation|职位
+网球拍,21,3,sport|体育 | SportTool|运动器材 | tennis|网球
+宇宙,21,1,celestial|天体
+面包店,21,6,commerce|商业 | InstitutePlace|场所 | sell|卖 | food|食品 | buy|买 | produce|制造
+梳子,21,2,tool|用具 | MakeUp|化妆
+酒瓶,21,3,tool|用具 | put|放置 | alcohol|酒
+拐杖,21,3,help|帮助 | tool|用具 | walk|走
+流行音乐,20,1,music|音乐
+药片,20,1,medicine|药物
+箭头,20,6,weapon|武器 | part|部件 | mark|标志 | firing|射击 | military|军 | head|头
+播音员,20,3,human|人 | Occupation|职位 | disseminate|传播
+曲线,20,2,linear|线 | shape|物形
+草坪,20,3,FlowerGrass|花草 | space|空间 | facilities|设施
+宗教,20,2,community|团体 | religion|宗教
+枝条,20,4,part|部件 | physiology|生理学 | limb|肢 | plant|植物
+手提袋,20,5,able|能 | bring|携带 | PatternValue|样式值 | put|放置 | tool|用具
+土路,20,1,route|道路
+军官,20,5,army|军队 | official|官 | human|人 | military|军 | fight|争斗
+香蕉,19,3,reproduce|生殖 | fruit|水果 | tree|树
+鲈鱼,19,1,fish|鱼
+学校,19,4,InstitutePlace|场所 | education|教育 | teach|教 | study|学习
+土豆,19,4,eat|吃 | part|部件 | base|根 | vegetable|蔬菜
+灰色,19,5,grey|灰 | pessimistic|悲观 | blurred|浑 | dark|暗 | vague|含混
+障碍,19,3,thing|万物 | disable|残疾 | obstruct|阻止
+和平,19,4,weak|弱 | peaceful|宁 | group|群体 | Circumstances|境况
+床头柜,19,3,furniture|家具 | store|保存 | put|放置
+匕首,19,3,military|军 | weapon|武器 | stab|扎
+检修孔,19,3,repair|修理 | route|道路 | facilities|设施
+魅力,19,3,human|人 | attract|吸引 | Ability|能力
+鸭子,19,2,bird|禽 | domesticated|家养
+土地,19,1,land|陆地
+蝴蝶,19,2,InsectWorm|虫 | fly|飞
+纱门,18,3,part|部件 | building|建筑物 | mouth|口
+橙汁,18,1,drinks|饮品
+壁橱,18,3,furniture|家具 | store|保存 | put|放置
+旅行,18,2,tour|旅游 | fact|事情
+人体模型,18,3,clothing|衣物 | display|展示 | tool|用具
+文件,18,1,document|文书
+松果,18,4,part|部件 | physiology|生理学 | embryo|胚 | tree|树
+雪橇,18,5,RainSnow|雨雪 | sport|体育 | ice|冰 | slide|滑 | tool|用具
+潜水员,18,6,location|位置 | waters|水域 | Occupation|职位 | swim|游 | human|人 | beneath|下
+建筑工人,18,3,Occupation|职位 | build|建造 | human|人
+工具箱,18,2,tool|用具 | put|放置
+酒杯,18,3,tool|用具 | put|放置 | alcohol|酒
+油灯,18,2,illuminate|照射 | tool|用具
+训练场,18,2,study|学习 | facilities|设施
+口红,17,6,MakeUp|化妆 | mouth|口 | apply|涂抹 | human|人 | part|部件 | tool|用具
+培根,17,2,cook|烹调 | food|食品
+野花,17,2,FlowerGrass|花草 | wild|野生
+双层,17,3,entity|实体 | delimit|划定 | part|部件
+稻田,17,4,land|陆地 | crop|庄稼 | agricultural|农 | planting|栽植
+三脚架,17,2,tool|用具 | SupportWeight|托住
+唱片,17,4,record|记录 | tool|用具 | music|音乐 | disseminate|传播
+奶酪,17,1,food|食品
+奖牌,17,2,tool|用具 | reward|奖励
+大厅,17,1,room|房间
+车库,17,3,LandVehicle|车 | store|保存 | facilities|设施
+标签,17,1,mark|标志
+徽章,17,1,mark|标志
+帖子,17,5,own|有 | InfoCarrier|信息载体 | document|文书 | computer|电脑 | internet|因特网
+基督,17,3,humanized|拟人 | Christian|基督教 | religion|宗教
+雪茄,17,1,tobacoo|烟草
+沙发,17,2,furniture|家具 | sit|坐蹲
+肌肉,17,4,flesh|肉 | AnimalHuman|动物 | physiology|生理学 | part|部件
+果皮,16,3,part|部件 | fruit|水果 | skin|皮
+眼睛,16,4,AnimalHuman|动物 | physiology|生理学 | eye|眼 | part|部件
+短袜,16,5,PutOn|穿戴 | foot|脚 | clothing|衣物 | human|人 | part|部件
+果树,16,3,reproduce|生殖 | fruit|水果 | tree|树
+豆腐,16,1,food|食品
+配件,16,2,fittings|配件 | implement|器具
+修女,16,3,female|女 | human|人 | religion|宗教
+头骨,16,5,physiology|生理学 | bone|骨 | AnimalHuman|动物 | part|部件 | head|头
+床头,16,4,furniture|家具 | edge|边 | location|位置 | sleep|睡
+蚊子,16,2,disease|疾病 | InsectWorm|虫
+狗窝,16,3,house|房屋 | livestock|牲畜 | alive|活着
+产品,16,2,mass|众 | artifact|人工物
+奖杯,16,2,tool|用具 | reward|奖励
+泥土,16,1,stone|土石
+会话,16,1,talk|谈话
+工人,16,3,human|人 | Occupation|职位 | industrial|工
+航天飞机,16,2,celestial|天体 | aircraft|飞行器
+蝴蝶结,15,1,shape|物形
+校车,15,8,automatic|自动 | InstitutePlace|场所 | LandVehicle|车 | education|教育 | human|人 | teach|教 | transport|运送 | study|学习
+门把手,15,5,OpenShut|开关 | hold|拿 | implement|器具 | part|部件 | hand|手
+蜡烛,15,2,illuminate|照射 | tool|用具
+农村,15,2,place|地方 | village|乡
+客厅,15,4,visit|看望 | human|人 | room|房间 | entertain|招待
+幽灵,15,3,humanized|拟人 | ugly|丑 | frighten|吓唬
+双筒,15,7,FormValue|形状值 | part|部件 | PatternValue|样式值 | body|身 | firing|射击 | military|军 | weapon|武器
+整体,15,2,thing|万物 | complete|整
+亲吻,15,5,touch|触 | ShowLove|示爱 | mouth|口 | AnimalHuman|动物 | part|部件
+煎锅,15,2,cook|烹调 | tool|用具
+笔记本,15,5,able|能 | computer|电脑 | bring|携带 | PatternValue|样式值 | account|簿册
+牛奶,15,6,female|女 | BodyFluid|体液 | livestock|牲畜 | drink|喝 | part|部件 | physiology|生理学
+肤色,15,4,human|人 | part|部件 | skin|皮 | Color|颜色
+穿山甲,15,2,medicine|药物 | beast|走兽
+战斗机,15,3,military|军 | weapon|武器 | aircraft|飞行器
+出租车,15,4,LandVehicle|车 | lend|借出 | automatic|自动 | commerce|商业
+独角兽,14,1,humanized|拟人
+混合物,14,2,thing|万物 | mixed|杂
+篷布,14,5,planar|面 | material|材料 | protect|保护 | thin|薄 | tool|用具
+传单,14,2,readings|读物 | disseminate|传播
+母亲,14,5,female|女 | lineal|直系 | human|人 | senior|长辈 | family|家庭
+轮椅,14,6,human|人 | sit|坐蹲 | disable|残疾 | SelfMove|自移 | furniture|家具 | ill|病态
+浴袍,14,7,wash|洗涤 | PutOn|穿戴 | swim|游 | clothing|衣物 | human|人 | part|部件 | body|身
+风铃,14,2,tool|用具 | MakeSound|发声
+翡翠,14,3,material|材料 | bird|禽 | treasure|珍宝
+水塔,14,3,provide|供 | facilities|设施 | water|水
+书柜,14,3,publications|书刊 | tool|用具 | put|放置
+森林,14,2,mass|众 | tree|树
+奶油,14,1,food|食品
+背心,14,5,PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | body|身
+水手,14,7,engage|从事 | ship|船 | waters|水域 | Occupation|职位 | human|人 | military|军 | fight|争斗
+蚂蚁,14,1,InsectWorm|虫
+二维码,14,4,artifact|人工物 | information|信息 | symbol|符号 | mean|指代
+圣诞老人,14,3,humanized|拟人 | congratulate|祝贺 | GiveAsGift|赠
+丝绸,14,3,clothing|衣物 | tool|用具 | material|材料
+乘船,14,2,TakeVehicle|搭乘 | ship|船
+寿司,14,3,RelatingToCountry|与特定国家相关 | Japan|日本 | food|食品
+剪刀,14,2,tool|用具 | break|折断
+蜂蜜,13,6,medicine|药物 | material|材料 | agricultural|农 | food|食品 | InsectWorm|虫 | foster|饲养
+奶牛,13,1,livestock|牲畜
+车道,13,4,part|部件 | LandVehicle|车 | route|道路 | VehicleGo|驶
+羊肉,13,4,flesh|肉 | part|部件 | livestock|牲畜 | food|食品
+骑手,13,3,human|人 | livestock|牲畜 | drive|驾驭
+念珠,13,4,Buddhism|佛教 | recite|诵读 | tool|用具 | religion|宗教
+赛车,13,5,sport|体育 | LandVehicle|车 | fact|事情 | SportTool|运动器材 | compete|比赛
+商标,13,2,mark|标志 | artifact|人工物
+拖把,13,2,wipe|擦拭 | tool|用具
+马术,13,6,sport|体育 | fact|事情 | livestock|牲畜 | knowledge|知识 | compete|比赛 | drive|驾驭
+圆桌,13,3,fair|公正 | furniture|家具 | put|放置
+稻草人,13,3,tool|用具 | bird|禽 | frighten|吓唬
+游轮,13,2,tour|旅游 | ship|船
+咖啡店,13,4,drinks|饮品 | InstitutePlace|场所 | drink|喝 | commerce|商业
+手枪,13,3,firing|射击 | military|军 | weapon|武器
+地幔,13,2,part|部件 | earth|大地
+花店,13,5,commerce|商业 | FlowerGrass|花草 | InstitutePlace|场所 | sell|卖 | buy|买
+獠牙,13,4,bite|啃咬 | AnimalHuman|动物 | physiology|生理学 | part|部件
+企鹅,13,1,bird|禽
+下巴,13,4,AnimalHuman|动物 | physiology|生理学 | mouth|口 | part|部件
+旗杆,13,4,hang|悬挂 | tool|用具 | mark|标志 | decorate|装饰
+工作人员,13,3,employ|雇用 | Occupation|职位 | human|人
+夹克,13,5,PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | body|身
+大灯,12,5,automatic|自动 | illuminate|照射 | LandVehicle|车 | part|部件 | head|头
+罂粟,12,2,FlowerGrass|花草 | drug|毒品
+番茄,12,4,eat|吃 | part|部件 | embryo|胚 | vegetable|蔬菜
+溪流,12,2,linear|线 | waters|水域
+新娘,12,4,human|人 | GetMarried|结婚 | female|女 | recent|新近
+人力车,12,2,manual|非自动 | LandVehicle|车
+皮鞋,12,5,PutOn|穿戴 | foot|脚 | clothing|衣物 | human|人 | part|部件
+冲浪板,12,3,sport|体育 | SportTool|运动器材 | swim|游
+实验室,12,4,InstitutePlace|场所 | experiment|实验 | knowledge|知识 | research|研究
+额头,12,5,physiology|生理学 | part|部件 | AnimalHuman|动物 | skin|皮 | head|头
+衣架,12,5,Appearance|外观 | put|放置 | clothing|衣物 | human|人 | tool|用具
+赛道,12,4,sport|体育 | part|部件 | route|道路 | compete|比赛
+日晷,12,3,measure|测量 | time|时间 | tool|用具
+地堡,12,3,defend|防守 | military|军 | facilities|设施
+爪子,12,3,animal|兽 | part|部件 | foot|脚
+凿子,12,3,dig|挖掘 | tool|用具 | pick|拾起
+面纱,12,3,decorate|装饰 | tool|用具 | PutOn|穿戴
+小轿车,12,2,LandVehicle|车 | automatic|自动
+部落,12,1,tribe|族群
+冷却器,12,2,tool|用具 | cool|制冷
+动漫,12,1,shows|表演物
+海岸线,12,3,BeNear|靠近 | land|陆地 | waters|水域
+烤肉串,12,5,flesh|肉 | food|食品 | cook|烹调 | livestock|牲畜 | part|部件
+多米诺骨牌,12,2,tool|用具 | recreation|娱乐
+指南针,12,3,tool|用具 | direction|方向 | tell|告诉
+三轮车,12,2,manual|非自动 | LandVehicle|车
+瓶塞,12,5,BlockUp|堵塞 | artifact|人工物 | put|放置 | part|部件 | tool|用具
+矩形,12,3,math|数学 | image|图像 | square|方
+电话亭,11,5,communicate|交流 | LengthLong|长 | DistanceValue|距离值 | tool|用具 | facilities|设施
+竹林,11,2,mass|众 | tree|树
+鸟嘴,11,3,part|部件 | bird|禽 | mouth|口
+教室,11,6,engage|从事 | room|房间 | education|教育 | fact|事情 | teach|教 | study|学习
+呼啦圈,11,1,SportTool|运动器材
+面包圈,11,1,food|食品
+降落伞,11,3,tool|用具 | aircraft|飞行器 | GoDown|下去
+树叶,11,4,hair|毛 | part|部件 | physiology|生理学 | plant|植物
+服装店,11,5,commerce|商业 | InstitutePlace|场所 | sell|卖 | buy|买 | clothing|衣物
+机场,11,4,aircraft|飞行器 | facilities|设施 | put|放置 | SelfMoveInDirection|方向性自移
+消火栓,11,3,remove|消除 | fire|火 | facilities|设施
+块状,11,1,shape|物形
+钳子,11,2,tool|用具 | hold|拿
+种类,11,3,entity|实体 | Attribute|属性 | Kind|类型
+佛塔,11,2,religion|宗教 | facilities|设施
+烟囱,11,5,building|建筑物 | implement|器具 | gas|气 | part|部件 | exhale|呼出
+运动器材,11,1,SportTool|运动器材
+羊皮纸,11,3,material|材料 | wrap|包扎 | write|写
+奖品,11,2,tool|用具 | reward|奖励
+补丁,11,2,repair|修理 | artifact|人工物
+砧板,11,4,cut|切削 | tool|用具 | food|食品 | cook|烹调
+棉花,11,4,material|材料 | crop|庄稼 | clothing|衣物 | tool|用具
+滴水,11,1,water|水
+床架,11,3,furniture|家具 | part|部件 | sleep|睡
+口袋,11,7,NounUnit|名量 | inanimate|无生物 | wrap|包扎 | put|放置 | clothing|衣物 | part|部件 | tool|用具
+苹果树,10,3,reproduce|生殖 | fruit|水果 | tree|树
+花生,10,2,fruit|水果 | crop|庄稼
+闪光,10,2,lights|光 | illuminate|照射
+记事本,10,3,record|记录 | information|信息 | account|簿册
+礼品,10,2,physical|物质 | GiveAsGift|赠
+麻线,10,3,linear|线 | fasten|拴连 | tool|用具
+比赛,10,3,sport|体育 | compete|比赛 | fact|事情
+茶杯,10,4,drinks|饮品 | tool|用具 | NounUnit|名量 | put|放置
+牙医,10,7,medical|医 | Occupation|职位 | doctor|医治 | bite|啃咬 | AnimalHuman|动物 | human|人 | part|部件
+信箱,10,3,tool|用具 | letter|信件 | put|放置
+垃圾,10,1,waste|废物
+双层床,10,2,furniture|家具 | sleep|睡
+庄稼,10,1,crop|庄稼
+缆车,10,1,LandVehicle|车
+摇椅,10,2,furniture|家具 | sit|坐蹲
+暴风,10,4,WeatherBad|坏天 | strong|强 | phenomena|现象 | wind|风
+后视镜,10,4,LandVehicle|车 | part|部件 | automatic|自动 | look|看
+播放器,10,2,disseminate|传播 | software|软件
+马桶,10,3,tool|用具 | excrement|排泄物 | put|放置
+驼鹿,10,1,beast|走兽
+网球,10,6,sport|体育 | fact|事情 | round|圆 | SportTool|运动器材 | exercise|锻炼 | tennis|网球
+打印机,9,3,tool|用具 | computer|电脑 | print|印刷
+板子,9,10,planar|面 | beat|打 | flat|扁 | wood|木 | implement|器具 | punish|处罚 | viscera|脏 | shape|物形 | part|部件 | tool|用具
+图表,9,1,image|图像
+折椅,9,4,furniture|家具 | fold|摺叠 | able|能 | sit|坐蹲
+骨骼,9,4,AnimalHuman|动物 | physiology|生理学 | bone|骨 | part|部件
+父亲,9,5,male|男 | lineal|直系 | human|人 | senior|长辈 | family|家庭
+服务员,9,6,commerce|商业 | eat|吃 | InstitutePlace|场所 | Occupation|职位 | TakeCare|照料 | human|人
+松鼠,9,1,beast|走兽
+体育,9,7,sport|体育 | education|教育 | fact|事情 | exercise|锻炼 | affairs|事务 | Physique|体格 | teach|教
+鸡腿,9,5,leg|腿 | food|食品 | part|部件 | bird|禽 | domesticated|家养
+白板,9,2,tool|用具 | write|写
+服务台,9,2,entertain|招待 | facilities|设施
+骆驼,9,1,beast|走兽
+蛤蜊,9,1,fish|鱼
+蜡笔,9,4,draw|画 | tool|用具 | colored|彩 | write|写
+草图,9,2,simple|简 | image|图像
+煤气炉,9,3,burn|焚烧 | tool|用具 | WarmUp|加热
+草原,9,2,FlowerGrass|花草 | land|陆地
+牧场,9,4,FlowerGrass|花草 | livestock|牲畜 | land|陆地 | foster|饲养
+背包,9,4,CarryOnBack|背起 | military|军 | tool|用具 | put|放置
+渔网,9,3,tool|用具 | fish|鱼 | catch|捉住
+时装店,9,6,commerce|商业 | InstitutePlace|场所 | sell|卖 | buy|买 | fashionable|时髦 | clothing|衣物
+证书,9,2,document|文书 | prove|证明
+拳击台,9,5,sport|体育 | exercise|锻炼 | boxing|拳击 | compete|比赛 | facilities|设施
+瑜伽,9,3,sport|体育 | exercise|锻炼 | fact|事情
+礼服,9,2,clothing|衣物 | formal|正式
+缘故,9,1,cause|原因
+电线,9,4,linear|线 | material|材料 | electricity|电 | transmit|传送
+课程,9,4,education|教育 | teach|教 | study|学习 | fact|事情
+火车站,9,6,load|装载 | artifact|人工物 | LandVehicle|车 | TakeAway|搬动 | human|人 | facilities|设施
+蜂窝,9,3,house|房屋 | InsectWorm|虫 | alive|活着
+书签,9,4,tool|用具 | internet|因特网 | publications|书刊 | mark|标志
+煎饼,9,1,food|食品
+钢笔,9,3,draw|画 | tool|用具 | write|写
+饺子,9,2,cook|烹调 | food|食品
+监狱,9,6,guilty|有罪 | InstitutePlace|场所 | detain|扣住 | punish|处罚 | human|人 | police|警
+彗星,9,1,celestial|天体
+雪花,9,1,RainSnow|雨雪
+洗发水,8,5,hair|毛 | wash|洗涤 | human|人 | part|部件 | tool|用具
+番茄酱,8,3,material|材料 | Taste|味道 | adjust|调整
+球形,8,1,round|圆
+浪费,8,2,lavish|浪费 | extravagant|奢
+淋浴,8,4,body|身 | AnimalHuman|动物 | part|部件 | wash|洗涤
+午餐,8,6,eat|吃 | fact|事情 | edible|食物 | time|时间 | day|日 | afternoon|午
+婚纱,8,2,clothing|衣物 | GetMarried|结婚
+裤子,8,5,leg|腿 | PutOn|穿戴 | clothing|衣物 | human|人 | part|部件
+歌剧,8,1,shows|表演物
+楼层,8,2,part|部件 | building|建筑物
+戒指,8,3,decorate|装饰 | tool|用具 | PutOn|穿戴
+生产,8,3,produce|制造 | reproduce|生殖 | fact|事情
+睡袋,8,3,tool|用具 | cover|遮盖 | sleep|睡
+海豚,8,2,beast|走兽 | swim|游
+图书馆,8,7,readings|读物 | PutInOrder|整理 | InstitutePlace|场所 | read|读 | borrow|借入 | gather|采集 | store|保存
+咖啡豆,8,2,drinks|饮品 | material|材料
+赛马,8,4,sport|体育 | livestock|牲畜 | compete|比赛 | fact|事情
+水枪,8,2,tool|用具 | recreation|娱乐
+骑师,8,5,sport|体育 | Occupation|职位 | TakeVehicle|搭乘 | livestock|牲畜 | human|人
+牡蛎,8,1,fish|鱼
+足球场,8,5,sport|体育 | football|足球 | exercise|锻炼 | compete|比赛 | facilities|设施
+穹顶,8,3,part|部件 | head|头 | building|建筑物
+平面图,8,1,image|图像
+印度教,8,2,community|团体 | religion|宗教
+卡车,8,4,LandVehicle|车 | automatic|自动 | transport|运送 | physical|物质
+僵尸,7,7,able|能 | die|死 | body|身 | AnimalHuman|动物 | SelfMove|自移 | part|部件 | physiology|生理学
+水管,7,4,material|材料 | linear|线 | water|水 | transmit|传送
+消防车,7,5,automatic|自动 | fire|火 | LandVehicle|车 | remove|消除 | police|警
+幼兽,7,2,animal|兽 | child|少儿
+车间,7,5,repair|修理 | InstitutePlace|场所 | industrial|工 | produce|制造 | part|部件
+水兵,7,4,human|人 | military|军 | fight|争斗 | waters|水域
+硬木,7,1,wood|木
+购物,7,3,buy|买 | commerce|商业 | artifact|人工物
+海藻,7,1,AlgaeFungi|低植
+太阳能,7,2,celestial|天体 | Strength|力量
+摄像机,7,4,AlterLocation|变空间位置 | tool|用具 | image|图像 | TakePicture|拍摄
+天线,7,4,linear|线 | tool|用具 | electricity|电 | transmit|传送
+雏菊,7,1,FlowerGrass|花草
+冰柱,7,1,ice|冰
+电线杆,7,6,material|材料 | transmit|传送 | linear|线 | PropUp|支撑 | tool|用具 | electricity|电
+部队,7,2,military|军 | army|军队
+潜水服,7,6,GoDown|下去 | location|位置 | waters|水域 | PutOn|穿戴 | clothing|衣物 | beneath|下
+邮票,7,2,post|邮寄 | coupon|票证
+售票亭,7,5,coupon|票证 | commerce|商业 | InstitutePlace|场所 | sell|卖 | buy|买
+拖船,7,2,pull|拉 | ship|船
+绣球花,7,1,FlowerGrass|花草
+参与者,7,2,engage|从事 | human|人
+鸡翅,7,5,food|食品 | bird|禽 | part|部件 | wing|翅 | domesticated|家养
+珍珠奶茶,7,1,drinks|饮品
+辫子,7,6,hair|毛 | ExpressAgainst|谴责 | reason|道理 | weave|辫编 | human|人 | part|部件
+水滴,7,1,water|水
+螳螂,7,1,InsectWorm|虫
+肋骨,7,4,AnimalHuman|动物 | physiology|生理学 | part|部件 | body|身
+面板,7,6,material|材料 | PlayWith|揉弄 | implement|器具 | cook|烹调 | part|部件 | tool|用具
+子弹,7,3,shoot|发射 | military|军 | weapon|武器
+种子,7,8,sport|体育 | community|团体 | embryo|胚 | strong|强 | part|部件 | physiology|生理学 | plant|植物 | compete|比赛
+低音,7,3,SoundVolume|音量 | LowVoice|低声 | sound|声
+蜥蜴,7,1,beast|走兽
+汉堡包,6,1,food|食品
+芥末,6,3,material|材料 | Taste|味道 | adjust|调整
+冥想,6,2,think|思考 | profound|深奥
+球场,6,4,sport|体育 | exercise|锻炼 | compete|比赛 | facilities|设施
+树皮,6,4,part|部件 | physiology|生理学 | tree|树 | skin|皮
+生菜,6,5,hair|毛 | eat|吃 | vegetable|蔬菜 | unprocessed|未加工 | part|部件
+扳手,6,6,loosen|放松 | implement|器具 | part|部件 | tighten|勒紧 | arm|臂 | tool|用具
+封面,6,2,publications|书刊 | part|部件
+仪表盘,6,3,LandVehicle|车 | part|部件 | aircraft|飞行器
+角落,6,2,angular|角 | location|位置
+服务器,6,1,computer|电脑
+柠檬水,6,1,drinks|饮品
+漫画,6,2,mock|嘲讽 | image|图像
+浆果,6,1,fruit|水果
+人物,6,4,human|人 | important|重要 | readings|读物 | famous|著名
+樱桃,6,2,FlowerGrass|花草 | fruit|水果
+女儿,6,5,junior|小辈 | female|女 | lineal|直系 | human|人 | family|家庭
+监控器,6,2,tool|用具 | supervise|监察
+机械,6,4,stiff|呆 | part|部件 | implement|器具 | machine|机器
+钓鱼,6,4,fish|鱼 | agricultural|农 | catch|捉住 | waters|水域
+扑克,6,3,tool|用具 | recreation|娱乐 | gamble|赌博
+乌鸦,6,1,bird|禽
+小说,6,2,literature|文 | text|语文
+等候,6,1,wait|等待
+土堆,6,3,protruding|凸 | small|小 | land|陆地
+工厂,6,3,produce|制造 | InstitutePlace|场所 | industrial|工
+山顶,6,4,protruding|凸 | part|部件 | head|头 | land|陆地
+搅拌机,6,3,mix|混合 | machine|机器 | industrial|工
+披萨,6,1,food|食品
+水龙头,6,4,part|部件 | TurnOn|启动 | implement|器具 | TurnOff|止动
+雨刮器,6,7,RainSnow|雨雪 | automatic|自动 | LandVehicle|车 | remove|消除 | part|部件 | tool|用具 | eye|眼
+晴天,6,2,WeatherFine|好天 | weather|天象
+花束,6,1,FlowerGrass|花草
+卡通,6,1,image|图像
+歌手,6,3,human|人 | sing|唱 | entertainment|艺
+电路板,6,2,part|部件 | computer|电脑
+救生衣,6,2,rescue|救助 | tool|用具
+树根,6,4,part|部件 | physiology|生理学 | tree|树 | base|根
+零食,6,1,edible|食物
+键盘,5,3,part|部件 | computer|电脑 | MusicTool|乐器
+咖喱,5,3,material|材料 | Taste|味道 | adjust|调整
+卷饼,5,2,cook|烹调 | food|食品
+热气球,5,1,aircraft|飞行器
+糖果,5,2,food|食品 | sweet|甜
+抹刀,5,2,apply|涂抹 | tool|用具
+门户网站,5,5,own|有 | InfoCarrier|信息载体 | document|文书 | computer|电脑 | internet|因特网
+炸弹,5,3,shoot|发射 | military|军 | weapon|武器
+领口,5,3,clothing|衣物 | part|部件 | head|头
+内衣,5,5,PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | body|身
+开胃菜,5,2,cook|烹调 | food|食品
+浮标,5,3,VehicleGo|驶 | mark|标志 | ship|船
+毕业生,5,4,human|人 | education|教育 | finish|完毕 | study|学习
+花盆,5,4,FlowerGrass|花草 | put|放置 | tool|用具 | planting|栽植
+陵墓,5,6,die|死 | body|身 | human|人 | part|部件 | bury|埋入 | facilities|设施
+药店,5,5,medicine|药物 | commerce|商业 | InstitutePlace|场所 | sell|卖 | buy|买
+逆戟鲸,5,2,beast|走兽 | swim|游
+蜻蜓,5,1,InsectWorm|虫
+热狗,5,1,food|食品
+菠菜,5,4,eat|吃 | hair|毛 | part|部件 | vegetable|蔬菜
+单簧管,5,1,MusicTool|乐器
+农产品,5,3,crop|庄稼 | agricultural|农 | artifact|人工物
+涟漪,5,2,small|小 | water|水
+故宫,5,4,ProperName|专 | Beijing|北京 | display|展示 | InstitutePlace|场所
+肥皂泡,5,2,shape|物形 | gas|气
+橡树,5,1,tree|树
+锡纸,5,1,material|材料
+特写,5,3,shows|表演物 | Scene|景象 | text|语文
+电影票,5,5,coupon|票证 | shows|表演物 | TakePicture|拍摄 | produce|制造 | look|看
+燕麦片,5,1,food|食品
+羊驼,5,1,livestock|牲畜
+水沟,5,2,linear|线 | waters|水域
+咖啡机,5,3,drinks|饮品 | cook|烹调 | tool|用具
+棕熊,5,1,beast|走兽
+矿井,5,4,material|材料 | produce|制造 | InstitutePlace|场所 | mine|矿
+壁虎,5,1,beast|走兽
+热带,5,5,TimeLong|长时间 | earth|大地 | year|年 | hot|热 | part|部件
+射击,5,5,sport|体育 | fact|事情 | exercise|锻炼 | firing|射击 | weapon|武器
+脖子,5,4,head|头 | AnimalHuman|动物 | physiology|生理学 | part|部件
+香菜,5,4,eat|吃 | hair|毛 | part|部件 | vegetable|蔬菜
+工具包,5,2,tool|用具 | put|放置
+蝎子,5,1,InsectWorm|虫
+阀门,5,3,part|部件 | control|控制 | implement|器具
+贫民窟,5,4,house|房屋 | human|人 | poor|穷 | reside|住下
+荒野,5,2,desolate|荒 | land|陆地
+小道,5,1,route|道路
+船员,5,4,human|人 | Occupation|职位 | TakeCare|照料 | ship|船
+水箱,5,3,tool|用具 | liquid|液 | put|放置
+椒盐,5,3,edible|食物 | chemical|化学物 | salty|咸
+行人,5,2,human|人 | walk|走
+营地,5,2,place|地方 | reside|住下
+茶具,5,2,drink|喝 | tool|用具
+办公用品,5,4,engage|从事 | duty|责任 | affairs|事务 | artifact|人工物
+球门,4,5,sport|体育 | football|足球 | exercise|锻炼 | compete|比赛 | facilities|设施
+香料,4,4,edible|食物 | tool|用具 | material|材料 | fragrant|香
+兽群,4,2,group|群体 | beast|走兽
+贝雷帽,4,5,PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | head|头
+婚礼,4,4,ComeTogether|集聚 | GetMarried|结婚 | congratulate|祝贺 | fact|事情
+科学家,4,3,own|有 | human|人 | knowledge|知识
+蚱蜢,4,1,InsectWorm|虫
+冲突,4,4,fact|事情 | politics|政 | fight|争斗 | FitNot|不适
+卷尺,4,5,Distance|距离 | Length|长度 | Width|宽度 | measure|测量 | tool|用具
+旅客列车,4,8,material|材料 | VehicleGo|驶 | LandVehicle|车 | route|道路 | linear|线 | metal|金属 | human|人 | transport|运送
+毛皮,4,6,material|材料 | skin|皮 | animal|兽 | clothing|衣物 | part|部件 | tool|用具
+活页夹,4,3,tool|用具 | store|保存 | document|文书
+淡紫色,4,2,light|淡 | purple|紫
+滑雪场,4,4,sport|体育 | exercise|锻炼 | compete|比赛 | facilities|设施
+牢房,4,7,room|房间 | guilty|有罪 | InstitutePlace|场所 | detain|扣住 | punish|处罚 | human|人 | police|警
+个人,4,5,1stPerson|我 | alone|独自 | individual|分别的 | human|人 | private|私
+咖啡馆,4,4,drinks|饮品 | InstitutePlace|场所 | drink|喝 | commerce|商业
+上衣,4,5,PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | body|身
+名片,4,5,Status|身分 | Name|姓名 | Occupation|职位 | tool|用具 | display|展示
+救护车,4,7,automatic|自动 | medical|医 | rescue|救助 | LandVehicle|车 | doctor|医治 | disease|疾病 | urgent|急
+篮球队,4,5,sport|体育 | basketball|篮球 | community|团体 | exercise|锻炼 | compete|比赛
+篮球场,4,5,sport|体育 | basketball|篮球 | exercise|锻炼 | compete|比赛 | facilities|设施
+舞厅,4,3,InstitutePlace|场所 | perform|表演 | recreation|娱乐
+温度计,4,3,measure|测量 | Temperature|温度 | tool|用具
+柠檬,4,1,fruit|水果
+鱼缸,4,4,tool|用具 | fish|鱼 | foster|饲养 | water|水
+芭比娃娃,4,3,tool|用具 | recreation|娱乐 | SpeBrand|特定牌子
+竹子,4,1,tree|树
+班级,4,5,InstitutePlace|场所 | education|教育 | part|部件 | teach|教 | study|学习
+石雕,4,3,cubic|体 | image|图像 | carve|雕刻
+视频,4,2,shows|表演物 | image|图像
+工艺,4,5,handle|处理 | problem|问题 | use|利用 | knowledge|知识 | concrete|具体
+研讨会,4,4,fact|事情 | ComeTogether|集聚 | knowledge|知识 | discuss|商讨
+麻雀,4,1,bird|禽
+壁炉,4,4,burn|焚烧 | building|建筑物 | WarmUp|加热 | facilities|设施
+废墟,4,4,incomplete|缺 | mishap|劫难 | building|建筑物 | part|部件
+肢体,4,4,part|部件 | physiology|生理学 | limb|肢 | AnimalHuman|动物
+鱿鱼,4,1,fish|鱼
+钢琴,4,1,MusicTool|乐器
+车站,4,6,load|装载 | artifact|人工物 | LandVehicle|车 | TakeAway|搬动 | human|人 | facilities|设施
+土豆片,4,1,food|食品
+手提包,4,5,able|能 | bring|携带 | PatternValue|样式值 | put|放置 | tool|用具
+贝类,4,1,fish|鱼
+乐团,4,4,community|团体 | perform|表演 | music|音乐 | entertainment|艺
+推土机,4,2,LandVehicle|车 | automatic|自动
+门闩,4,4,part|部件 | fix|定住 | implement|器具 | fasten|拴连
+叉车,4,3,LandVehicle|车 | pick|拾起 | transport|运送
+应用程序,4,1,software|软件
+蛋白石,4,2,material|材料 | treasure|珍宝
+糖果店,4,6,commerce|商业 | InstitutePlace|场所 | sell|卖 | buy|买 | food|食品 | sweet|甜
+三色堇,4,1,FlowerGrass|花草
+斑马线,4,4,human|人 | part|部件 | route|道路 | cross|越过
+油菜籽,4,4,embryo|胚 | part|部件 | agricultural|农 | vegetable|蔬菜
+手帕,4,2,wipe|擦拭 | tool|用具
+新婚夫妇,4,4,human|人 | GetMarried|结婚 | mass|众 | recent|新近
+黄油,4,4,material|材料 | StateLiquid|液态 | food|食品 | lubricate|润滑
+齿轮,4,2,part|部件 | implement|器具
+新郎,4,4,human|人 | GetMarried|结婚 | male|男 | recent|新近
+飞盘,4,2,tool|用具 | recreation|娱乐
+海鸥,4,1,bird|禽
+长颈鹿,4,1,beast|走兽
+手柄,4,3,hand|手 | part|部件 | implement|器具
+面包师,4,3,human|人 | cook|烹调 | Occupation|职位
+纹身,4,6,material|材料 | stab|扎 | part|部件 | AlterColor|变颜色 | human|人 | body|身
+污染,4,4,pollute|使脏 | mishap|劫难 | entity|实体 | Environment|情况
+橄榄,3,1,fruit|水果
+枪口,3,4,military|军 | weapon|武器 | mouth|口 | part|部件
+电视塔,3,4,shows|表演物 | image|图像 | facilities|设施 | disseminate|传播
+婴儿床,3,4,child|少儿 | furniture|家具 | human|人 | sleep|睡
+头巾,3,5,PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | head|头
+流水线,3,3,produce|制造 | facilities|设施 | industrial|工
+新闻,3,4,news|新闻 | information|信息 | new|新 | disseminate|传播
+战斗,3,4,military|军 | fight|争斗 | endeavour|卖力 | fact|事情
+战争,3,3,military|军 | fight|争斗 | fact|事情
+圣杯,3,5,HighRank|高等 | tool|用具 | put|放置 | drinks|饮品 | purpose|目的
+蟑螂,3,1,InsectWorm|虫
+教练,3,5,sport|体育 | education|教育 | Occupation|职位 | human|人 | teach|教
+银行,3,6,SetAside|留存 | money|货币 | InstitutePlace|场所 | TakeBack|取回 | borrow|借入 | finance|金融
+滑水板,3,2,SportTool|运动器材 | slide|滑
+躺椅,3,3,furniture|家具 | LieDown|躺卧 | sit|坐蹲
+记录器,3,3,record|记录 | tool|用具 | InfoElement|信息元素
+菊花,3,1,FlowerGrass|花草
+蟋蟀,3,1,InsectWorm|虫
+注射器,3,3,doctor|医治 | tool|用具 | medical|医
+泡沫,3,12,liquid|液 | agricultural|农 | industrial|工 | thing|万物 | Circumstances|境况 | round|圆 | ResultFrom|缘于 | event|事件 | gas|气 | fake|伪 | flourishing|兴 | economy|经济
+神话,3,2,humanized|拟人 | text|语文
+北极熊,3,1,beast|走兽
+幼熊,3,2,child|少儿 | beast|走兽
+门环,3,3,part|部件 | building|建筑物 | mouth|口
+麻将,3,3,tool|用具 | recreation|娱乐 | gamble|赌博
+哑铃,3,1,SportTool|运动器材
+风帽,3,5,PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | head|头
+试管,3,2,experiment|实验 | tool|用具
+洗衣机,3,3,clothing|衣物 | tool|用具 | wash|洗涤
+肉汁,3,1,drinks|饮品
+扣子,3,3,clothing|衣物 | fittings|配件 | fasten|拴连
+冲浪,3,1,swim|游
+清洁工,3,3,human|人 | Occupation|职位 | clean|使净
+装饰品,3,2,decorate|装饰 | tool|用具
+离合器,3,2,part|部件 | machine|机器
+政治家,3,2,politics|政 | human|人
+系统,3,6,consistent|有条理 | artifact|人工物 | bone|骨 | animate|生物 | part|部件 | physiology|生理学
+衣柜,3,3,clothing|衣物 | tool|用具 | put|放置
+充电器,3,3,tool|用具 | electricity|电 | feed|喂
+病床,3,4,furniture|家具 | ill|病态 | medical|医 | sleep|睡
+医院,3,4,doctor|医治 | disease|疾病 | InstitutePlace|场所 | medical|医
+爬行动物,3,1,beast|走兽
+朝圣者,3,5,place|地方 | salute|致敬 | religion|宗教 | SelfMove|自移 | human|人
+钻石,3,2,material|材料 | treasure|珍宝
+紧身裤,3,6,leg|腿 | PutOn|穿戴 | female|女 | clothing|衣物 | human|人 | part|部件
+散热器,3,3,remove|消除 | tool|用具 | Heat|热量
+邮件,3,5,communicate|交流 | post|邮寄 | letter|信件 | physical|物质 | internet|因特网
+冰块,3,1,ice|冰
+地衣,3,1,AlgaeFungi|低植
+扩音器,3,2,tool|用具 | disseminate|传播
+葫芦,3,3,tool|用具 | plant|植物 | put|放置
+泡芙,3,1,food|食品
+蠕虫,3,1,InsectWorm|虫
+音乐家,3,5,compile|编辑 | Occupation|职位 | music|音乐 | entertainment|艺 | human|人
+流动,3,3,able|能 | SelfMove|自移 | flow|流
+画家,3,3,draw|画 | human|人 | entertainment|艺
+三角形,3,4,angular|角 | math|数学 | image|图像 | FormValue|形状值
+肉丸,3,2,cook|烹调 | food|食品
+手表,3,3,tool|用具 | time|时间 | tell|告诉
+床上用品,3,2,tool|用具 | sleep|睡
+生日蛋糕,3,4,eat|吃 | ComeToWorld|问世 | congratulate|祝贺 | food|食品
+附件,3,5,artifact|人工物 | publications|书刊 | text|语文 | part|部件 | tail|尾
+风味,3,5,Style|风格 | special|特别 | edible|食物 | thing|万物 | Taste|味道
+栖息地,3,2,place|地方 | reside|住下
+三文鱼,3,1,fish|鱼
+峡谷,3,3,land|陆地 | narrow|窄 | dented|凹
+铁砧,3,3,metal|金属 | tool|用具 | beat|打
+茶园,3,8,hair|毛 | agricultural|农 | InstitutePlace|场所 | tree|树 | drinks|饮品 | part|部件 | reproduce|生殖 | planting|栽植
+跷跷板,3,2,tool|用具 | recreation|娱乐
+插头,3,4,fittings|配件 | tool|用具 | connect|连接 | electricity|电
+文件柜,3,4,furniture|家具 | store|保存 | document|文书 | put|放置
+山路,3,3,protruding|凸 | land|陆地 | route|道路
+书籍,3,2,publications|书刊 | mass|众
+芦笋,3,1,vegetable|蔬菜
+松子,3,4,part|部件 | physiology|生理学 | embryo|胚 | tree|树
+礼物,3,2,physical|物质 | GiveAsGift|赠
+成人,3,3,human|人 | adult|成年 | grow|成长
+板球,3,5,sport|体育 | fact|事情 | cricket|板球 | SportTool|运动器材 | exercise|锻炼
+移动,3,4,able|能 | SelfMove|自移 | adjust|调整 | TakeAway|搬动
+球杆,3,2,sport|体育 | SportTool|运动器材
+葡萄酒,3,1,alcohol|酒
+机房,3,4,ship|船 | room|房间 | put|放置 | machine|机器
+手铐,3,5,guilty|有罪 | detain|扣住 | human|人 | tool|用具 | police|警
+肩膀,3,4,arm|臂 | AnimalHuman|动物 | physiology|生理学 | part|部件
+钟摆,3,4,time|时间 | part|部件 | tool|用具 | tell|告诉
+壕沟,3,4,hide|藏匿 | military|军 | fight|争斗 | facilities|设施
+老师,3,4,Occupation|职位 | education|教育 | teach|教 | human|人
+花蜜,3,10,medicine|药物 | material|材料 | agricultural|农 | excrement|排泄物 | foster|饲养 | food|食品 | sweet|甜 | fly|飞 | InsectWorm|虫 | StateLiquid|液态
+天竺葵,2,2,FlowerGrass|花草 | medicine|药物
+飞行员,2,4,human|人 | Occupation|职位 | aircraft|飞行器 | drive|驾驭
+豚鼠,2,1,beast|走兽
+河床,2,4,linear|线 | part|部件 | base|根 | waters|水域
+后院,2,3,hind|后 | building|建筑物 | location|位置
+风笛,2,1,MusicTool|乐器
+风车,2,6,agricultural|农 | wind|风 | CauseToDo|使动 | crop|庄稼 | recreation|娱乐 | tool|用具
+拳击手,2,4,sport|体育 | exercise|锻炼 | human|人 | boxing|拳击
+伤口,2,3,forming|形成 | wounded|受伤 | location|位置
+司机,2,5,automatic|自动 | LandVehicle|车 | Occupation|职位 | human|人 | drive|驾驭
+创可贴,2,4,doctor|医治 | tool|用具 | wrap|包扎 | medical|医
+直升机,2,1,aircraft|飞行器
+足球,2,6,sport|体育 | fact|事情 | round|圆 | football|足球 | SportTool|运动器材 | exercise|锻炼
+洗涤剂,2,2,chemical|化学物 | wash|洗涤
+柜台,2,5,commerce|商业 | sell|卖 | buy|买 | furniture|家具 | display|展示
+足球比赛,2,4,sport|体育 | football|足球 | compete|比赛 | fact|事情
+跑车,2,2,sport|体育 | LandVehicle|车
+猕猴桃,2,3,reproduce|生殖 | fruit|水果 | tree|树
+橘子,2,1,fruit|水果
+搅拌器,2,3,mix|混合 | machine|机器 | industrial|工
+铁塔,2,6,material|材料 | transmit|传送 | linear|线 | metal|金属 | electricity|电 | facilities|设施
+爆米花,2,1,food|食品
+面包屑,2,2,waste|废物 | food|食品
+雨靴,2,7,RainSnow|雨雪 | obstruct|阻止 | PutOn|穿戴 | foot|脚 | clothing|衣物 | human|人 | part|部件
+海豹,2,1,beast|走兽
+甜点,2,3,food|食品 | sweet|甜 | more|较
+真菌,2,3,bacteria|微生物 | AlgaeFungi|低植 | biology|生物学
+橡木,2,1,tree|树
+橡子,2,4,part|部件 | physiology|生理学 | embryo|胚 | tree|树
+台式,2,5,PatternValue|样式值 | put|放置 | furniture|家具 | part|部件 | head|头
+野鸭,2,2,bird|禽 | wild|野生
+登山者,2,4,protruding|凸 | human|人 | land|陆地 | GoUp|上去
+平台,2,3,part|部件 | building|建筑物 | facilities|设施
+糖浆,2,3,edible|食物 | material|材料 | sweet|甜
+灭火器,2,3,remove|消除 | tool|用具 | fire|火
+苹果汁,2,1,drinks|饮品
+摄影师,2,3,human|人 | Occupation|职位 | TakePicture|拍摄
+脚趾,2,4,AnimalHuman|动物 | physiology|生理学 | foot|脚 | part|部件
+拖车,2,2,pull|拉 | LandVehicle|车
+垫圈,2,2,part|部件 | implement|器具
+方向盘,2,5,automatic|自动 | LandVehicle|车 | part|部件 | hand|手 | drive|驾驭
+壁龛,2,7,location|位置 | humanized|拟人 | salute|致敬 | religion|宗教 | put|放置 | Buddhism|佛教 | tool|用具
+药草,2,2,medicine|药物 | material|材料
+帆布,2,3,clothing|衣物 | tool|用具 | material|材料
+投递,2,1,post|邮寄
+蒙古包,2,2,house|房屋 | tribe|族群
+鞋店,2,9,commerce|商业 | PutOn|穿戴 | InstitutePlace|场所 | sell|卖 | buy|买 | foot|脚 | clothing|衣物 | human|人 | part|部件
+海龟,2,1,fish|鱼
+怪物,2,5,ugly|丑 | frighten|吓唬 | eccentric|僻 | humanized|拟人 | human|人
+教学,2,4,education|教育 | teach|教 | study|学习 | fact|事情
+羽毛球,2,5,badminton|羽毛球 | sport|体育 | fact|事情 | SportTool|运动器材 | exercise|锻炼
+家庭影院,2,4,InstitutePlace|场所 | display|展示 | entertainment|艺 | family|家庭
+沙漠,2,2,barren|瘠 | land|陆地
+染料,2,2,material|材料 | AlterColor|变颜色
+文具,2,3,draw|画 | tool|用具 | write|写
+耳朵,2,4,listen|听 | AnimalHuman|动物 | physiology|生理学 | part|部件
+烟灰缸,2,4,waste|废物 | tool|用具 | tobacoo|烟草 | put|放置
+青蛙,2,1,beast|走兽
+集装箱,2,3,tool|用具 | transport|运送 | put|放置
+文凭,2,5,education|教育 | finish|完毕 | document|文书 | study|学习 | prove|证明
+小腿,2,4,AnimalHuman|动物 | physiology|生理学 | part|部件 | leg|腿
+宾馆,2,6,reside|住下 | eat|吃 | InstitutePlace|场所 | TakeCare|照料 | tour|旅游 | recreation|娱乐
+煤炭,2,3,material|材料 | stone|土石 | burn|焚烧
+警车,2,8,guilty|有罪 | automatic|自动 | LandVehicle|车 | detain|扣住 | transport|运送 | human|人 | check|查 | police|警
+路由器,2,7,communicate|交流 | information|信息 | computer|电脑 | disseminate|传播 | mouth|口 | part|部件 | facilities|设施
+河豚,2,1,fish|鱼
+长裙,2,7,leg|腿 | PutOn|穿戴 | female|女 | LengthLong|长 | clothing|衣物 | human|人 | part|部件
+故事情节,2,3,part|部件 | bone|骨 | fact|事情
+万花筒,2,2,tool|用具 | recreation|娱乐
+过滤器,2,2,filter|滤清 | tool|用具
+铙钹,2,1,MusicTool|乐器
+牙膏,2,6,wipe|擦拭 | physiology|生理学 | bite|啃咬 | AnimalHuman|动物 | part|部件 | tool|用具
+杠铃,2,1,SportTool|运动器材
+链锯,2,2,tool|用具 | break|折断
+橡皮图章,2,3,order|命令 | human|人 | do|做
+哲学家,2,3,own|有 | human|人 | knowledge|知识
+烟斗,2,3,addict|嗜好 | tool|用具 | tobacoo|烟草
+花篮,2,3,FlowerGrass|花草 | load|装载 | tool|用具
+牙刷,2,5,wipe|擦拭 | bite|啃咬 | AnimalHuman|动物 | part|部件 | tool|用具
+转椅,2,2,furniture|家具 | sit|坐蹲
+炊具,2,2,cook|烹调 | tool|用具
+诗歌,2,2,literature|文 | text|语文
+鹈鹕,2,1,bird|禽
+宴会厅,2,2,eat|吃 | room|房间
+曲棍球,2,5,sport|体育 | fact|事情 | round|圆 | exercise|锻炼 | SportTool|运动器材
+图标,2,2,computer|电脑 | symbol|符号
+蜜蜂,2,2,InsectWorm|虫 | fly|飞
+积木,2,2,tool|用具 | recreation|娱乐
+鞋盒,2,7,PutOn|穿戴 | foot|脚 | put|放置 | clothing|衣物 | human|人 | part|部件 | tool|用具
+皮夹克,2,5,PutOn|穿戴 | clothing|衣物 | human|人 | part|部件 | body|身
+机舱,2,3,room|房间 | aircraft|飞行器 | ship|船
+化学,2,3,chemistry|化学 | chemical|化学物 | knowledge|知识
+双簧管,2,1,MusicTool|乐器
+杏仁,2,3,part|部件 | fruit|水果 | embryo|胚
+母鸡,2,3,bird|禽 | female|女 | domesticated|家养
+团队,2,4,part|部件 | affairs|事务 | organization|组织 | handle|处理
+菜花,2,4,eat|吃 | hair|毛 | part|部件 | vegetable|蔬菜
+砂锅,2,2,cook|烹调 | tool|用具
+理发师,2,5,hair|毛 | MakeUp|化妆 | Occupation|职位 | human|人 | part|部件
+松饼,2,1,food|食品
+果冻,2,1,food|食品
+泡菜,2,1,food|食品
+软糖,2,1,food|食品
+礁石,2,2,stone|土石 | waters|水域
+体重,2,2,Weight|重量 | AnimalHuman|动物
+蜘蛛网,2,4,produce|制造 | InsectWorm|虫 | tool|用具 | catch|捉住
+印刷,2,1,print|印刷
+甘蔗,2,5,material|材料 | sweet|甜 | part|部件 | crop|庄稼 | body|身
+调味汁,2,3,material|材料 | Taste|味道 | adjust|调整
+花粉,2,4,part|部件 | physiology|生理学 | embryo|胚 | plant|植物
+虹膜,2,4,AnimalHuman|动物 | physiology|生理学 | eye|眼 | part|部件
+马球,2,5,sport|体育 | fact|事情 | round|圆 | exercise|锻炼 | SportTool|运动器材
+金门大桥,2,3,US|美国 | ProperName|专 | bridge|桥梁
+奶茶,2,1,drinks|饮品
+卵石,2,1,stone|土石
+炮塔,2,3,firing|射击 | military|军 | facilities|设施
+教皇,2,7,royal|皇 | HeadOfState|元首 | community|团体 | Occupation|职位 | religion|宗教 | human|人 | Catholic|天主教
+冲浪者,2,2,human|人 | swim|游
+动车,1,9,material|材料 | VehicleGo|驶 | LandVehicle|车 | route|道路 | linear|线 | metal|金属 | fast|快 | human|人 | transport|运送
+园丁,1,7,agricultural|农 | FlowerGrass|花草 | Occupation|职位 | education|教育 | human|人 | teach|教 | planting|栽植
+服务,1,3,engage|从事 | affairs|事务 | TakeCare|照料
+芹菜,1,4,eat|吃 | body|身 | vegetable|蔬菜 | part|部件
+草莓,1,1,fruit|水果
+牛油果,1,1,fruit|水果
+仙人掌,1,1,FlowerGrass|花草
+野兽,1,2,wild|野生 | beast|走兽
+香肠,1,1,food|食品
+运动场,1,4,sport|体育 | exercise|锻炼 | compete|比赛 | facilities|设施
+护栏,1,2,fittings|配件 | building|建筑物
+骑士,1,4,human|人 | military|军 | fight|争斗 | army|军队
+蘑菇,1,5,slack|偷懒 | eat|吃 | MakeTrouble|捣乱 | vegetable|蔬菜 | AlgaeFungi|低植
+风力,1,9,Strength|力量 | wind|风 | machine|机器 | CauseToDo|使动 | function|活动 | Intensity|强度 | PerformanceValue|性能值 | physical|物质 | exhale|呼出
+工作服,1,2,clothing|衣物 | industrial|工
+宿舍,1,7,reside|住下 | InstitutePlace|场所 | education|教育 | house|房屋 | human|人 | teach|教 | study|学习
+瓢虫,1,1,InsectWorm|虫
+锦标,1,2,tool|用具 | reward|奖励
+字形,1,2,Pattern|样式 | character|文字
+坦克,1,3,military|军 | weapon|武器 | LandVehicle|车
+涡轮机,1,2,part|部件 | machine|机器
+中世纪,1,2,time|时间 | past|过去
+螃蟹,1,1,fish|鱼
+客机,1,3,human|人 | aircraft|飞行器 | transport|运送
+薰衣草,1,1,FlowerGrass|花草
+雪球,1,1,RainSnow|雨雪
+狐狸,1,1,beast|走兽
+闹钟,1,3,tool|用具 | time|时间 | tell|告诉
+啄木鸟,1,1,bird|禽
+抗议,1,2,protest|抗议 | text|语文
+吊索,1,3,hang|悬挂 | fittings|配件 | implement|器具
+乒乓球,1,6,sport|体育 | fact|事情 | round|圆 | SportTool|运动器材 | exercise|锻炼 | TableTennis|乒乓球
+猴子,1,1,beast|走兽
+奶瓶,1,3,drinks|饮品 | tool|用具 | feed|喂
+疤痕,1,2,trace|痕 | wounded|受伤
+信号,1,1,information|信息
+精装书,1,2,hardback|精装 | readings|读物
+沙滩排球,1,4,sport|体育 | exercise|锻炼 | volleyball|排球 | fact|事情
+回收站,1,3,InstitutePlace|场所 | waste|废物 | collect|收
+豌豆,1,4,eat|吃 | part|部件 | embryo|胚 | vegetable|蔬菜
+农民,1,3,human|人 | Occupation|职位 | agricultural|农
+电路,1,4,linear|线 | part|部件 | implement|器具 | electricity|电
+彩蛋,1,2,decorate|装饰 | tool|用具
+发型,1,4,Pattern|样式 | hair|毛 | part|部件 | human|人
+燃料,1,2,material|材料 | burn|焚烧
+鞋楦,1,7,PutOn|穿戴 | foot|脚 | produce|制造 | clothing|衣物 | human|人 | part|部件 | tool|用具
+胜地,1,4,Scene|景象 | tour|旅游 | place|地方 | famous|著名
+腹部,1,4,AnimalHuman|动物 | physiology|生理学 | part|部件 | body|身
+操纵杆,1,3,part|部件 | control|控制 | implement|器具
+女装,1,6,PutOn|穿戴 | female|女 | clothing|衣物 | human|人 | part|部件 | body|身
+酒吧,1,4,drink|喝 | InstitutePlace|场所 | commerce|商业 | alcohol|酒
+温度,1,4,Temperature|温度 | perception|感知 | physical|物质 | experience|感受
+海狮,1,1,beast|走兽
+砂浆,1,2,material|材料 | building|建筑物
+薯条,1,2,cook|烹调 | food|食品
+志愿者,1,3,engage|从事 | human|人 | voluntary|自愿
+格子,1,4,square|方 | tool|用具 | store|保存 | shape|物形
+宠物店,1,7,commerce|商业 | InstitutePlace|场所 | sell|卖 | buy|买 | livestock|牲畜 | recreation|娱乐 | domesticated|家养
+跑步,1,1,run|跑
+道路,1,1,route|道路
+百合,1,1,FlowerGrass|花草
+肚子,1,7,food|食品 | body|身 | AnimalHuman|动物 | viscera|脏 | digest|消化 | part|部件 | physiology|生理学
+工程师,1,4,human|人 | plan|计划 | Occupation|职位 | industrial|工
+火锅,1,2,cook|烹调 | tool|用具
+纤维,1,1,material|材料
+速度限制,1,2,Boundary|界限 | Speed|速度
+珊瑚礁,1,1,stone|土石
+粉底,1,2,result|结果 | MakeUp|化妆
+香槟酒,1,1,alcohol|酒
+香槟,1,1,alcohol|酒
+公路,1,3,AlterLocation|变空间位置 | fast|快 | route|道路
+微波炉,1,2,cook|烹调 | tool|用具
+金属,1,1,metal|金属
+订单,1,4,MakeAppointment|约定 | buy|买 | document|文书 | artifact|人工物
+古筝,1,2,MusicTool|乐器 | China|中国
+月饼,1,1,food|食品
+滤器,1,2,filter|滤清 | tool|用具
+模具,1,2,produce|制造 | tool|用具
+薄荷,1,1,medicine|药物
+烟草,1,2,FlowerGrass|花草 | tobacoo|烟草
+家庭作业,1,5,engage|从事 | education|教育 | fact|事情 | teach|教 | study|学习
+会议,1,6,permanent|永久性 | fact|事情 | institution|机构 | discuss|商讨 | ComeTogether|集聚 | politics|政
+辩论,1,2,debate|辩论 | fact|事情
+乐谱,1,3,publications|书刊 | record|记录 | music|音乐
+眼影,1,1,image|图像
+信使,1,3,human|人 | letter|信件 | transmit|传送
+拉链,1,4,clothing|衣物 | fittings|配件 | tool|用具 | fasten|拴连
+档案,1,1,document|文书
+袖子,1,3,clothing|衣物 | part|部件 | arm|臂
+木炭,1,3,material|材料 | burn|焚烧 | wood|木
+开瓶器,1,3,tool|用具 | open|打开 | put|放置
+老鼠,1,1,beast|走兽
+葡萄,1,1,fruit|水果
+吊桥,1,1,bridge|桥梁
+食用,1,2,eat|吃 | able|能
+贻贝,1,1,fish|鱼
+美容院,1,5,commerce|商业 | Appearance|外观 | InstitutePlace|场所 | beautify|美化 | human|人
+讲坛,1,6,fact|事情 | discuss|商讨 | ComeTogether|集聚 | teach|教 | speak|说 | facilities|设施
+娱乐中心,1,2,InstitutePlace|场所 | recreation|娱乐
+桃子,1,1,fruit|水果
+抗议者,1,2,protest|抗议 | human|人
+条纹,1,1,image|图像
+石灰,1,2,material|材料 | build|建造
+卷心菜,1,4,eat|吃 | hair|毛 | part|部件 | vegetable|蔬菜
+芒果,1,3,reproduce|生殖 | fruit|水果 | tree|树
+方糖,1,3,material|材料 | Taste|味道 | adjust|调整
+竹节虫,1,1,InsectWorm|虫
+美洲虎,1,1,beast|走兽
+主题,1,3,Content|内容 | text|语文 | primary|主
+订书机,1,3,publications|书刊 | fasten|拴连 | tool|用具
+大脑,1,5,physiology|生理学 | internal|内 | AnimalHuman|动物 | part|部件 | head|头
+鬃毛,1,5,hair|毛 | AnimalHuman|动物 | part|部件 | physiology|生理学 | beast|走兽
+水母,1,1,fish|鱼
+甜菜,1,6,material|材料 | eat|吃 | vegetable|蔬菜 | crop|庄稼 | base|根 | part|部件
+秒表,1,3,tool|用具 | time|时间 | tell|告诉
+哥特式,1,2,PatternValue|样式值 | building|建筑物
+缰绳,1,4,linear|线 | tool|用具 | livestock|牲畜 | control|控制
+洗碗机,1,4,edible|食物 | tool|用具 | put|放置 | wash|洗涤
+电站,1,4,produce|制造 | InstitutePlace|场所 | electricity|电 | industrial|工
+会议室,1,5,engage|从事 | room|房间 | fact|事情 | discuss|商讨 | ComeTogether|集聚
+棒球队,1,5,sport|体育 | community|团体 | exercise|锻炼 | baseball|棒球 | compete|比赛
+工作台,1,3,furniture|家具 | tool|用具 | engage|从事
+加热器,1,2,tool|用具 | WarmUp|加热
+蜈蚣,1,1,InsectWorm|虫
+战舰,1,3,military|军 | weapon|武器 | ship|船
+歌曲,1,2,sing|唱 | music|音乐
+雪地,1,3,land|陆地 | RainSnow|雨雪 | cover|遮盖
+晚餐,1,6,night|夜 | eat|吃 | fact|事情 | edible|食物 | time|时间 | day|日
+阁楼,1,1,room|房间
+中层,1,1,intermediate|中等
+铁匠,1,4,human|人 | metal|金属 | Occupation|职位 | industrial|工
+农田,1,4,land|陆地 | crop|庄稼 | agricultural|农 | planting|栽植
+队员,1,3,community|团体 | Occupation|职位 | human|人
+风暴,1,7,uprise|暴动 | wind|风 | WeatherBad|坏天 | fact|事情 | politics|政 | phenomena|现象 | strong|强
+橡皮,1,3,material|材料 | wipe|擦拭 | tool|用具
+啤酒瓶,1,3,tool|用具 | put|放置 | alcohol|酒
+苹果酒,1,1,alcohol|酒
+法官,1,4,human|人 | Occupation|职位 | police|警 | judge|裁定
+柿子,1,1,fruit|水果
+冰箱,1,5,medicine|药物 | edible|食物 | tool|用具 | cool|制冷 | store|保存
+航空母舰,1,3,military|军 | weapon|武器 | ship|船
+环状,1,1,round|圆
+猪肉,1,4,flesh|肉 | part|部件 | livestock|牲畜 | food|食品
+招待会,1,4,edible|食物 | ComeTogether|集聚 | entertain|招待 | fact|事情
+圆点,1,2,text|语文 | symbol|符号
+啮齿动物,1,1,beast|走兽
+舰队,1,7,waters|水域 | ship|船 | army|军队 | part|部件 | military|军 | weapon|武器 | fight|争斗
+调整,1,1,adjust|调整
+调料,1,3,material|材料 | Taste|味道 | adjust|调整
+电动机,1,6,Strength|力量 | machine|机器 | CauseToDo|使动 | function|活动 | produce|制造 | physical|物质
+骡子,1,1,livestock|牲畜
+帆船,1,1,ship|船
+套房,1,2,house|房屋 | room|房间
+珊瑚,1,2,material|材料 | treasure|珍宝
+腰果,1,3,reproduce|生殖 | fruit|水果 | tree|树
+大厦,1,2,house|房屋 | big|大
+记者,1,5,compile|编辑 | news|新闻 | Occupation|职位 | human|人 | gather|采集
+车门,1,3,part|部件 | LandVehicle|车 | mouth|口
+桦树,1,1,tree|树
+耙子,1,2,tool|用具 | agricultural|农
+概念车,1,2,LandVehicle|车 | fashionable|时髦
+货船,1,3,inanimate|无生物 | transport|运送 | ship|船
+枫糖浆,1,3,edible|食物 | material|材料 | sweet|甜
+五弦琴,1,1,MusicTool|乐器
+消防水带,1,3,remove|消除 | tool|用具 | fire|火
+熔岩,1,5,stone|土石 | fire|火 | land|陆地 | protruding|凸 | exhale|呼出
+发电机,1,3,produce|制造 | electricity|电 | machine|机器
+边境,1,5,place|地方 | country|国家 | politics|政 | edge|边 | part|部件
